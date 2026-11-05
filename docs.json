@@ -230,6 +230,31 @@
         ]
       },
       {
+        "tab": "Scope Mesh",
+        "icon": "share-nodes",
+        "groups": [
+          {
+            "group": "Get started",
+            "pages": [
+              "mesh/overview",
+              "mesh/try-the-demo"
+            ]
+          },
+          {
+            "group": "Use it with your assistant",
+            "pages": [
+              "mesh/use-in-claude-or-chatgpt"
+            ]
+          },
+          {
+            "group": "Reference",
+            "pages": [
+              "mesh/privacy"
+            ]
+          }
+        ]
+      },
+      {
         "tab": "Help",
         "icon": "life-ring",
         "groups": [
@@ -292,6 +317,10 @@
           {
             "label": "Polya",
             "href": "https://askpolya.com"
+          },
+          {
+            "label": "Scope Mesh (preview)",
+            "href": "https://mesh.canvascope.org"
           }
         ]
       },

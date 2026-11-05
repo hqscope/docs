@@ -9,7 +9,7 @@
 
 <p align="center">
   <img alt="Built with Mintlify" src="https://img.shields.io/badge/built_with-Mintlify-0D9373">
-  <img alt="73 MDX pages" src="https://img.shields.io/badge/MDX-73_pages-1B1F24?logo=mdx&logoColor=white">
+  <img alt="77 MDX pages" src="https://img.shields.io/badge/MDX-77_pages-1B1F24?logo=mdx&logoColor=white">
   <img alt="Node.js 20 or later" src="https://img.shields.io/badge/Node.js-20%2B-5FA04E?logo=nodedotjs&logoColor=white">
   <a href="https://docs.canvascope.org"><img alt="Live at docs.canvascope.org" src="https://img.shields.io/badge/status-live_at_docs.canvascope.org-2F9E5B"></a>
 </p>
@@ -40,7 +40,7 @@ The three Scope apps work on the same courses: the Chrome extension finds a read
 
 ## What's on the site
 
-The site has five tabs and 73 pages. A page appears in the sidebar only when [`docs.json`](docs.json) lists it under `navigation`.
+The site has six tabs and 77 pages. A page appears in the sidebar only when [`docs.json`](docs.json) lists it under `navigation`.
 
 | Tab | Pages | What it covers |
 |---|---|---|
@@ -48,6 +48,7 @@ The site has five tabs and 73 pages. A page appears in the sidebar only when [`d
 | **Chrome extension** | 21 | Installing, connecting courses, search, due dates, Ask Scope, study tools, Send to Lectra, shortcuts |
 | **Lectra** | 27 | Library, Apple Pencil markup, notebooks, scanning, recording lectures, Python and Jupyter, Git, Lectra for Mac, backups |
 | **Polya** | 11 | Adding a course, chat with citations, study modes, exam practice, using Polya in ChatGPT and Claude |
+| **Scope Mesh** | 4 | The early preview: what a mesh is, the website demo, using the demo in Claude and ChatGPT, privacy |
 | **Help** | 6 | Getting help, troubleshooting, FAQ, glossary, release notes, legal |
 
 Pages are built from Mintlify's components, so each kind of content has one consistent shape.
@@ -114,6 +115,7 @@ On October 26, 2026, both checks passed with Mintlify CLI 4.2.1055.
 | `chrome/` | The Scope extension for Chrome |
 | `lectra/` | Lectra for iPad, plus Lectra for Mac and Lectra Receiver |
 | `polya/` | Polya, the course tutor at askpolya.com |
+| `mesh/` | Scope Mesh, the early preview at mesh.canvascope.org |
 | `resources/` | Help, troubleshooting, FAQ, glossary, release notes, legal |
 | `images/` | Page screenshots, one folder per section (none yet) |
 | `logo/`, `favicon.svg` | Brand marks for light and dark mode |
