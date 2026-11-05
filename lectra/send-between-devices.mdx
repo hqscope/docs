@@ -4,7 +4,7 @@ description: "Move PDFs between Chrome, Lectra on your iPad, another iPad, and y
 sidebarTitle: "Send between devices"
 ---
 
-Lectra can send a document from your iPad to your computer's browser, to another iPad, or to your Mac, and bring PDFs from Chrome to your iPad. Every transfer is something you start on purpose. Lectra doesn't keep your libraries in step across devices, so a document you send is a copy.
+Lectra can send a document from your iPad to your computer's browser or to Lectra on another device, bring PDFs from Chrome to your iPad, and send files to your Mac during a Remote Desktop session. Every transfer is something you start on purpose. Lectra doesn't keep your libraries in step across devices, so a document you send is a copy.
 
 ## Before you begin
 
@@ -16,9 +16,9 @@ Lectra can send a document from your iPad to your computer's browser, to another
 | From | To | How |
 |---|---|---|
 | Chrome | iPad | Send a PDF from Chrome with the Scope extension or Lectra Receiver. |
-| iPad | Chrome | In a document, tap **Export to Scope**. The PDF downloads in Chrome. |
-| iPad | Another iPad | In a document, tap **Export to Scope**, and then choose the other iPad. |
-| iPad | Mac | During a Remote Desktop session, send a file to the Mac. |
+| iPad | Chrome | Choose **Send to…**, and then pick your browser under **Scope extension**. The PDF downloads in Chrome. |
+| iPad | Another iPad | Choose **Send to…**, and then pick the other device under **Other devices**. |
+| iPad | Mac | During a Remote Desktop session, tap **Send Files**. |
 | iPad and Mac | Each other | Copy and paste during a Remote Desktop session. |
 
 The following sections explain each one.
@@ -32,55 +32,39 @@ You can send PDFs from Chrome with either of two Chrome extensions:
 
 If you install both, Lectra Receiver's **Send to Lectra** button takes the place of the Scope extension's on website PDFs.
 
-On your iPad, files from Chrome arrive in the **Scope Inbox** in your library. If Lectra is open, a message says the file arrived, with an **Open** button.
+On your iPad, files from Chrome arrive in the **Scope Inbox** in the sidebar. If you're in your library when a file arrives, a message says the file arrived, with an **Open** button. If you're writing in a document, the file waits in the **Scope Inbox**, and the inbox shows how many new files arrived.
 
-### Open arrivals automatically
-
-You can have Lectra open a file the moment it arrives.
-
-<Steps>
-  <Step title="Open Settings">
-    Open Lectra's **Settings**, and then tap **App**. To learn how to open Settings, see [Settings](/lectra/settings).
-  </Step>
-  <Step title="Turn on automatic opening">
-    Under **Files from Scope**, turn on **Open files from Scope automatically**.
-  </Step>
-</Steps>
-
-A file that arrives while you're browsing your library opens right away. While you're writing in a document, it waits for a tap instead.
-
-To get a notification when a file arrives while Lectra is closed, allow notifications for Lectra when it asks, or turn them on in your iPad's **Settings** app.
+To get a notification when a file arrives while Lectra is closed, open the **Scope Inbox** and tap **Turn On** next to **Get a notification when a document arrives**. You can also turn on notifications for Lectra in your iPad's **Settings** app.
 
 ## Send a document from your iPad
 
-Lectra sends the document as a PDF with your markup on the pages.
-
 <Steps>
-  <Step title="Open the document">
-    In Lectra, open the document you want to send.
-  </Step>
-  <Step title="Tap Export to Scope">
-    Tap the document's name at the top of the screen, and then tap **Export to Scope**. You can also find **Export to Scope** in **More actions** (the three dots).
+  <Step title="Choose Send to">
+    In a document, tap **Share** (the square with an arrow) in the top bar, and then tap **Send to…**. In a narrow window, **Share** is under **More**. In your library, you can also touch and hold a document, and then tap **Send to…**. **Send to…** appears in a document only when you're signed in.
   </Step>
   <Step title="Choose where to send it">
-    If you have more than one place to send to, Lectra shows a **Send to** list. Each destination shows **Ready**, or when it was last open. Tap the one you want. If you have only one destination, Lectra sends to it without asking.
+    The **Send** sheet lists the places you can send to, grouped under **Scope extension** and **Other devices**. Each one shows **Online**, when it was last seen, or that it receives when it next opens. Tap the one you want.
   </Step>
-  <Step title="Wait for the confirmation">
-    Lectra shows "Sending to" followed by the destination's name, and then "Sent to" when the document is on its way.
+  <Step title="Send it">
+    Tap **Send to** followed by the destination's name. Lectra shows **Preparing…**, then **Uploading** with a percentage, then **Delivered** when the document arrives, or **Sent** when it's waiting for the other device to open.
   </Step>
 </Steps>
+
+Above the button, the **Send** sheet says what it sends. A document you wrote on goes as a PDF with your marks drawn in. A PDF without marks goes as the original PDF. A Python notebook goes as the notebook file. Your document stays in your library, unchanged.
 
 What happens next depends on where you sent it:
 
 | Destination | What you see there |
 |---|---|
-| A browser, such as **Chrome + macOS** | The PDF downloads to the computer's **Downloads** folder, through the Scope extension or Lectra Receiver. Chrome doesn't show a separate notification. Lectra on your iPad confirms when it has downloaded. |
-| Another iPad | Lectra on that iPad asks where to add the document, in **Add to Lectra**. |
+| A browser, under **Scope extension** | The PDF downloads to the computer's **Downloads** folder, through the Scope extension or Lectra Receiver. Chrome doesn't show a separate notification. |
+| Another device, under **Other devices** | The document arrives in the **Scope Inbox** in Lectra on that device. |
 
-A destination that isn't open right now still works. The document waits, and arrives when that device next opens Lectra, Chrome, or the extension. In the **Send to** list, such a destination shows "Will arrive when it next opens" or when it was last open.
+A destination that isn't open right now still works. The document waits, and arrives when that device next opens Lectra, Chrome, or the extension.
 
 <Note>
-  You can send documents up to 25 MB. A browser appears in the **Send to** list only while the Scope extension or Lectra Receiver is signed in to your account in that browser.
+  - A browser appears in the list only while the Scope extension or Lectra Receiver is signed in to your account in that browser.
+  - If a document is too large to send, Lectra tells you the largest size it can send.
+  - The Mac app you can download today doesn't appear in this list. To send a file to your Mac, use [Send files to your Mac](#send-a-file-to-your-mac).
 </Note>
 
 ## Send a file to your Mac
@@ -89,48 +73,51 @@ You send files to your Mac during a Remote Desktop session. You need [Lectra for
 
 <Steps>
   <Step title="Connect to your Mac">
-    In Lectra, open **Remote Desktop**, and then tap **Connect** next to your Mac. To learn more, see [Use Remote Desktop](/lectra/remote-desktop).
+    In Lectra, open the **Mac** section, and then tap **Connect** on your Mac's card. To learn more, see [Use Remote Desktop](/lectra/remote-desktop).
   </Step>
-  <Step title="Tap Send files">
-    In the control bar, tap **Send files**. On a narrow screen, it's under **More**.
+  <Step title="Open Send Files">
+    In the control bar, tap **Send Files**. On a narrow screen, it's under **More** (•••).
   </Step>
-  <Step title="Choose a file">
-    In **Send to your Mac**, tap **Photos**, **Camera**, or **Files**, and then pick one item.
+  <Step title="Choose files">
+    Tap **Choose Files…**, and then pick one or more files. You can also drag files onto your Mac's screen.
   </Step>
 </Steps>
 
-The file lands in the **Lectra** folder in your Mac's **Downloads** folder. To send a Lectra document with your markup, export it to the Files app first, and then send it from **Files**. To learn how to export, see [Export and share](/lectra/export-and-share).
+The files land in the **Lectra** folder in your Mac's **Downloads** folder. To send a Lectra document with your markup, export it to the Files app first, and then send it from there. To learn how to export, see [Export and share](/lectra/export-and-share).
 
 <Note>
-  Keep Lectra open until the file finishes sending. Leaving Lectra or disconnecting cancels it. Lectra for Mac can't send files back to your iPad. To move a file from your Mac to your iPad, use AirDrop or the Files app, and then add it to Lectra. To learn how, see [Import documents](/lectra/import).
+  Keep Lectra open until the files finish sending. Leaving Lectra ends the session. Lectra for Mac can't send files back to your iPad. To move a file from your Mac to your iPad, use AirDrop or the Files app, and then add it to Lectra. To learn how, see [Import documents](/lectra/import).
 </Note>
 
 ## Share a clipboard with your Mac
 
-During a Remote Desktop session, you can copy text between your iPad and your Mac:
+During a Remote Desktop session, tap **Clipboard** in the control bar:
 
-- **From your Mac**: copy text on the Mac. It's on your iPad's clipboard right away.
-- **From your iPad**: copy text, and then tap **Send clipboard** in the control bar.
+- **From your Mac**: with **Share Clipboard** on, text you copy on the Mac is ready to paste on your iPad.
+- **From your iPad**: copy text, and then tap **Paste** under **Paste to** followed by your Mac's name.
 
-Only text is shared. The clipboards stop sharing when the session ends.
+Only text is shared. The clipboards stop sharing when the session ends. To learn more, see [Copy and paste between iPad and Mac](/lectra/remote-desktop#copy-and-paste-between-ipad-and-mac).
 
 ## Troubleshooting
 
 <AccordionGroup>
-  <Accordion title="“Open Scope extension on desktop”">
-    Lectra didn't find a browser to send to. On your computer, open Chrome and make sure the Scope extension or Lectra Receiver is signed in to the same account as Lectra. Then send again.
+  <Accordion title="“No devices to send to”">
+    Lectra didn't find a browser or another device to send to. On your computer, open Chrome and make sure the Scope extension or Lectra Receiver is signed in to the same account as Lectra. On another iPad, open Lectra signed in to the same account. Then tap **Check Again**.
   </Accordion>
-  <Accordion title="“File too large to export (25 MB max).”">
-    The document is larger than 25 MB. To share it another way, see [Export and share](/lectra/export-and-share).
+  <Accordion title="“Nothing is ready to receive it right now.”">
+    The destination isn't signed in or hasn't opened recently. Open Chrome with the extension signed in, or open Lectra on the other device, and then send again.
   </Accordion>
-  <Accordion title="“Please sign in again to export.”">
+  <Accordion title="“This document is larger than …, the most that can be sent at once.”">
+    The document is too large to send this way. To share it another way, see [Export and share](/lectra/export-and-share).
+  </Accordion>
+  <Accordion title="“Sign in again to send documents.”">
     Your sign-in on this iPad expired. Sign in to Lectra again, and then send the document.
   </Accordion>
-  <Accordion title="My other iPad or my browser isn't in the Send to list">
-    Make sure it's signed in to the same Lectra account, and open Lectra, Chrome, or the extension on it once so it can register.
+  <Accordion title="My other iPad or my browser isn't in the Send list">
+    Make sure it's signed in to the same Lectra account, and open Lectra, Chrome, or the extension on it once so it can register. Then tap the refresh button in the **Send** sheet.
   </Accordion>
   <Accordion title="A file from Chrome didn't arrive on my iPad">
-    Open Lectra and check the **Scope Inbox** in your library. Make sure Lectra on your iPad is signed in to the same account as the extension.
+    Open Lectra and check the **Scope Inbox**. Make sure Lectra on your iPad is signed in to the same account as the extension.
   </Accordion>
 </AccordionGroup>
 

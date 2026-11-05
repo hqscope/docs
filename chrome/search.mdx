@@ -1,10 +1,10 @@
 ---
 title: "Search your courses"
-description: "Find any file, page, assignment, quiz, or video across all your Canvas and Brightspace courses from one search bar."
+description: "Pick the courses you want, then find any file, page, assignment, quiz, or video in them from one search bar."
 sidebarTitle: "Search"
 ---
 
-Scope searches every course you've opened at once, so you don't have to remember which course, module, or folder something lives in. Type a few words, such as `lecture 7` or `hw4`, and open the result. Searching happens on your computer, so it works the same in every course and doesn't depend on your school's own search settings.
+Scope searches the courses you pick, so you don't have to remember which module or folder something lives in. Pick one course or several, type a few words, such as `lecture 7` or `hw4`, and open the result. Searching happens on your computer, so it works the same in every course and doesn't depend on your school's own search settings.
 
 ## Before you begin
 
@@ -12,7 +12,7 @@ Scope needs to find your courses first. Open your Canvas or Brightspace site onc
 
 ## Two ways to search
 
-You can search from a course page or from the Scope icon. Both search the same courses.
+You can search from a course page or from the Scope icon. Both start by asking which courses to search.
 
 | Where | How to open it | Best for |
 |---|---|---|
@@ -23,11 +23,33 @@ You can search from a course page or from the Scope icon. Both search the same c
   The search bar opens only on Canvas and Brightspace pages at addresses Scope recognizes. On other sites, including a school site you added in Settings, click the Scope icon instead.
 </Note>
 
+## Choose your courses
+
+When you open the search bar or the Scope popup, Scope first asks **Which classes are we looking at?** Until you pick, the search box says **Choose your courses first**.
+
+- **Pick one course.** Click it, or highlight it and press <kbd>Enter</kbd>. Scope moves on right away.
+- **Pick several.** Hold <kbd>Shift</kbd> and click each course you want except the last. You can also hold <kbd>⌘</kbd> or <kbd>Ctrl</kbd>. Scope shows how many you've picked, such as **2 picked. Your next click starts.** Then click the last course without holding a key.
+- **Find an older course.** The list starts with this term's courses, such as **Fall 2026 courses**. To see the rest, click **View all courses**. To go back to this term, click **Show Fall 2026 only**.
+- **Update the list.** If a course is missing, click **Reload courses**.
+
+After you pick, the courses you chose appear as small labels at the top, and the search box says **Search selected courses or ask a question**. Search results, the agenda, and [Ask Scope](/chrome/ask-scope) use only those courses.
+
+<Note>
+  Scope asks again each time you open the search bar or the popup. To decide which courses belong to this term, Scope treats January through June as Spring and July through December as Fall. A course is listed under this term only when its name or its term in Canvas says so. Every other course appears after you click **View all courses**.
+</Note>
+
+### Change your courses
+
+To pick different courses, click **← Back** at the top left. You can also press <kbd>⌘</kbd>+<kbd>Z</kbd> or <kbd>Ctrl</kbd>+<kbd>Z</kbd> while the search box is empty. The course list opens again with nothing picked. Changing your courses clears your results and any answer that's showing.
+
 ## Search from a course page
 
 <Steps>
   <Step title="Open the search bar">
     On a Canvas or Brightspace page, press <kbd>⌘</kbd>+<kbd>K</kbd> or <kbd>Ctrl</kbd>+<kbd>K</kbd>. The Scope search bar opens over the page.
+  </Step>
+  <Step title="Choose your courses">
+    Click the course you want to search. See [Choose your courses](#choose-your-courses).
   </Step>
   <Step title="Type what you're looking for">
     Type a few words. Results update as you type.
@@ -39,7 +61,7 @@ You can search from a course page or from the Scope icon. Both search the same c
 
 To close the search bar, press <kbd>Esc</kbd> or click outside it.
 
-Before you type anything, the search bar shows what you opened recently. If you haven't opened anything yet, it shows **Search your courses, or start with what's due this week.** and your work due in the next seven days.
+Before you type anything, the search bar shows what you opened recently in the courses you picked. If you haven't opened anything yet, it shows **Search your courses, or start with what's due this week.** and the work due in those courses in the next seven days.
 
 ## Search from the Scope popup
 
@@ -47,8 +69,11 @@ Before you type anything, the search bar shows what you opened recently. If you 
   <Step title="Open the popup">
     Click the Scope icon in your toolbar.
   </Step>
+  <Step title="Choose your courses">
+    Click the course you want to search. See [Choose your courses](#choose-your-courses).
+  </Step>
   <Step title="Type in the search box">
-    The box says **Search or type a command**. Results replace the due-date list as you type. The line above the results shows how many results there are and which courses they come from.
+    The box says **Search selected courses or ask a question**. Results replace the due-date list as you type. The line above the results shows how many results there are and which courses they come from.
   </Step>
   <Step title="Open a result">
     Click a result, or highlight it with the arrow keys and press <kbd>Enter</kbd>. To open it in a new background tab instead, hold <kbd>⌘</kbd> or <kbd>Ctrl</kbd> while you click.
@@ -96,12 +121,6 @@ Pinning keeps an item one click away at the top of the popup.
 - Pinned items appear in a row above the due-date list. To see only pinned work on your agenda, click the **Pinned** tab.
 - To unpin an item, click the pin icon again.
 
-## Limit search to one course
-
-If a search finds nothing, and you're on a course page, the popup offers **Try this course only**. Click it to limit both search and the due-date list to that course.
-
-While the limit is on, a pill with the course name and the word "only" appears above the list, for example **BIO 1A only**. To show every course again, click the **×** on the pill (**Show all courses**).
-
 ## Browse everything Scope found
 
 To see every item Scope has found, grouped by type:
@@ -117,9 +136,10 @@ To see every item Scope has found, grouped by type:
 ## If you don't find what you're looking for
 
 - **No matches yet** means nothing matched your words. Try fewer or different words. In the popup, click **Show due items** to go back to your agenda, or **Browse everything Scope found**.
+- Check the course labels at the top. If the item is in a course you didn't pick, click **← Back** and pick that course too.
 - If a file is new, Scope may not have found it yet. Open the course and choose **Refresh sync**. See [Check for new material now](/chrome/connect-your-courses#check-for-new-material-now).
 - If the text inside a PDF doesn't match, Scope may still be reading it. Large courses can take a few minutes.
-- If you see **Nothing here yet. Open Canvas once and your courses show up.**, Scope hasn't found any courses. Click **Open Canvas** (or **Find My Courses** in the search bar).
+- If the course list says **No courses yet. Open Canvas, use Refresh sync in Scope, then reload this list.**, Scope hasn't found any courses. Open your Canvas site in a tab, choose **Refresh sync** from the **More actions** menu, then click **Reload courses**. See [Connect your courses](/chrome/connect-your-courses).
 
 To ask a question about your courses instead of searching for a file, type the question in the search bar. See [Ask Scope](/chrome/ask-scope).
 

@@ -12,6 +12,10 @@ Lectra for Mac is a free app that connects your Mac to Lectra on your iPad. With
   The Chrome extension named Lectra Receiver is a different app. To learn about it, see [Lectra Receiver for Chrome](/lectra/receiver).
 </Note>
 
+<Info>
+  Lectra on your iPad calls this app Lectra for Mac, and its setup steps refer to it as Lectra. On your Mac, the app appears as **Lectra Receiver** in the menu bar, in your **Applications** folder, and in **System Settings**.
+</Info>
+
 ## Before you begin
 
 - A Mac with macOS 13 Ventura or later. Both Apple silicon and Intel Macs work.
@@ -41,7 +45,7 @@ Lectra for Mac is a free app that connects your Mac to Lectra on your iPad. With
   </Step>
 </Steps>
 
-When setup is complete, the menu shows **Ready** and says that your Mac is reachable from your iPad. To connect from your iPad, see [Remote Desktop](/lectra/remote-desktop).
+When setup is complete, the menu shows **Ready** and says that your Mac is reachable from your iPad. To connect from your iPad, open the **Mac** section in Lectra. To learn more, see [Remote Desktop](/lectra/remote-desktop).
 
 ### Why the app needs these permissions
 
@@ -101,9 +105,11 @@ Shows where files that you send from your iPad are saved. By default, they go to
 
 Your iPad can wake a sleeping Mac so you can connect to it. The **General** tab of the app's settings tells you which kind of wake works on your Mac:
 
-- **From anywhere**: works when you allow notifications for Lectra Receiver. A Mac that has been asleep for a long time, or a laptop on battery with the lid closed, still has to be woken by hand.
-- **On the same Wi-Fi only**: your iPad can wake the Mac when both are on the same network. To wake it from anywhere, allow notifications for Lectra Receiver in **System Settings** > **Notifications**.
-- **Can't wake**: your iPad can't wake the Mac once it sleeps. Turn on **Wake for network access** in **System Settings**, and allow notifications for Lectra Receiver. The app's **Open System Settings…** button takes you to the right place.
+- From anywhere: works when you allow notifications for Lectra Receiver. A Mac that has been asleep for a long time, or a laptop on battery with the lid closed, still has to be woken by hand.
+- On the same Wi-Fi only: your iPad can wake the Mac when both are on the same network. To wake it from anywhere, allow notifications for Lectra Receiver in **System Settings** > **Notifications**.
+- Not at all: your iPad can't wake the Mac once it sleeps. Turn on **Wake for network access** in **System Settings**, and allow notifications for Lectra Receiver. The app's **Open System Settings…** button takes you to the right place.
+
+On your iPad, a Mac that can be woken shows **Wake** on its card in the **Mac** section.
 
 <Tip>
   On a MacBook, **Wake for network access** is under **System Settings** > **Battery** > **Options**. On a desktop Mac, it's under **System Settings** > **Energy**.
@@ -134,6 +140,11 @@ Your iPad can wake a sleeping Mac so you can connect to it. The **General** tab 
     - The app is open, and its menu says **Ready**.
     - **Share this Mac** is on.
     - The account shown in **Settings…** > **Account** is the same account you use in Lectra on your iPad.
+
+    Then, in the **Mac** section of Lectra on your iPad, tap **Check for Macs**.
+  </Accordion>
+  <Accordion title="My Mac isn't in Lectra's Send list">
+    Lectra for Mac doesn't receive documents from the **Send to…** list in Lectra on your iPad. To send a file to your Mac, use **Send Files** during a Remote Desktop session. To learn how, see [Send files to your Mac](/lectra/remote-desktop#send-files-to-your-mac).
   </Accordion>
   <Accordion title="My iPad can't reach the Mac when it's asleep">
     Open **Settings…** > **General** and read the note under **Stay ready for your iPad**. Follow it to turn on **Wake for network access** and allow notifications. Keep the Mac plugged in for the most reliable wake.

@@ -103,7 +103,7 @@ npx mint validate       # build errors and warnings
 npx mint broken-links   # internal links that point nowhere
 ```
 
-On October 26, 2026, both checks passed with Mintlify CLI 4.2.1055.
+On November 4, 2026, both checks passed.
 
 ## Layout
 

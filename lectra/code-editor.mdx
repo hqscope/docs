@@ -1,132 +1,130 @@
 ---
 title: "Use the code editor"
-description: "Create projects, edit code with syntax highlighting, search across files, and keep a terminal next to your code."
+description: "Create projects, edit code with syntax highlighting, run Python files, search across files, and keep a terminal next to your code."
 sidebarTitle: "Code editor"
 ---
 
-Lectra has a code editor for programming assignments and other projects. A project is a folder of files. You can edit files with syntax highlighting, search across the whole project, jump to functions, keep a terminal open under your code, and track changes with Git.
+Lectra has a code editor for programming assignments and other projects. A project is a folder of files. You can edit files with syntax highlighting, run Python files, search across the whole project, keep a terminal open under your code, and track changes with Git.
 
 ## Create a project
 
-You can start an empty project or copy one from GitHub.
+In the sidebar, under **Work**, tap **Projects**, and then tap **Add Project** (+). Choose one of these:
 
 <Tabs>
-  <Tab title="Empty project">
+  <Tab title="New Project">
     <Steps>
-      <Step title="Go to Projects">
-        In your library, tap **Projects**.
-      </Step>
-      <Step title="Create a folder">
-        Tap **New**, and then tap **Folder**.
+      <Step title="Choose a starting point">
+        Under **Start with**, choose **Empty** for a folder with a README, **Python** for a `main.py` file that's ready to run, or **Web Page** for HTML, CSS, and a script.
       </Step>
       <Step title="Name it">
-        In **Create Project Folder**, type a name, and then tap **Create**.
+        Type a name. To keep a history of your changes, leave **Track changes with Git** on.
+      </Step>
+      <Step title="Create it">
+        Tap **Create Project**. The project opens in the code editor.
       </Step>
     </Steps>
   </Tab>
-  <Tab title="From GitHub">
-    In **Projects**, tap **New** > **Clone a Repo**, and then choose a repository. To learn more, see [Use Git](/lectra/git#clone-a-repository).
+  <Tab title="Clone Repository">
+    Copy a project from GitHub or another Git address. To learn more, see [Use Git](/lectra/git#clone-a-repository).
+  </Tab>
+  <Tab title="Import Folder from Files">
+    Choose a folder in the Files app. Lectra copies it into **Projects**. The original folder in Files doesn't change.
   </Tab>
 </Tabs>
 
-To open a project, tap it in the **Projects** tab. To delete one, tap **Select** in the Projects tab, select the project, and then tap **Delete**.
+You can also start a project from your library: tap **New**, and then tap **Code Project** or **Clone Repository**.
+
+Your projects are folders, so they also show up in the Files app, in the `Projects` folder under **On My iPad** > **Lectra**.
+
+## Manage projects
+
+To open a project, tap it on the **Projects** screen. To find one, use **Find a project**.
+
+To rename or delete a project, press and hold it. The menu has these options:
+
+- **Open**
+- **Rename…**: renames the project and its folder.
+- **Copy Remote Address**: for a project that has a Git remote.
+- **Delete…**: asks you to confirm, and then deletes the project and its files.
 
 ## Work with files
 
-When a project opens, its files are listed in **Files** on the left. To show or hide the list, tap the sidebar button at the top left, or press <kbd>⌘</kbd> <kbd>B</kbd>.
+When a project opens, its files are listed on the left. To show or hide the list, tap **Show Files** or **Hide Files** at the top left, or press <kbd>⌘</kbd> <kbd>B</kbd>.
 
-- **Open a file**: tap it in **Files**. It opens in a tab.
-- **Create a file**: tap **New File** (+) in **Files**, or press <kbd>⌘</kbd> <kbd>N</kbd>. Type a path such as `src/main.py`, and then tap **Create**. Lectra creates any folders in the path.
-- **Refresh the list**: tap **Refresh Files**, for example after you create files in the terminal.
+- **Open a file**: tap it. It opens in a tab.
+- **Create a file**: tap **New File** at the top of the list, or press <kbd>⌘</kbd> <kbd>N</kbd>.
+- **Add folders or files from Files**: tap **File actions** (the three dots) at the top of the list, and then tap **New Folder…** or **Import from Files…**.
+- **Rename, move, or delete**: press and hold a file or folder, and then tap **Rename…**, **Move To…**, **Duplicate**, **Copy Path**, or **Delete…**.
+- **Refresh the list**: tap **File actions** > **Refresh**, for example after you create files in the terminal.
 
-To rename, move, or delete files and folders, use the terminal commands `mv`, `rm`, and `mkdir`. To learn more, see [Use the terminal](/lectra/terminal#files-and-folders).
+Images open as a preview. Jupyter notebooks (`.ipynb` files) open in the notebook editor. To learn more, see [Use Jupyter notebooks](/lectra/jupyter-notebooks).
 
 ## Edit code
 
-Lectra saves as you type. The top bar shows **Saving...** and then **Saved**. You can also press <kbd>⌘</kbd> <kbd>S</kbd>.
+Lectra saves as you type. Below the editor, the status shows **Edited** while a change is waiting and **Saved** when it's done. To save right away, press <kbd>⌘</kbd> <kbd>S</kbd>.
 
-The editor highlights these languages: Python, JavaScript, TypeScript, JSX and TSX, HTML, XML, SVG, CSS, SCSS, Less, JSON, Markdown, Rust, C, C++, Objective-C, Go, Swift, YAML, TOML, shell scripts, and Dockerfiles.
+The editor highlights these languages: Python, JavaScript, TypeScript, JSX and TSX, HTML, XML and SVG, CSS, SCSS, and Less, JSON, Markdown, C and C++, Java, Kotlin, and Scala, Rust, Go, Swift, Ruby, R, SQL, YAML, TOML, and shell scripts. It also matches brackets, closes them for you, and suggests words as you type.
+
+To change how text looks, tap **More** in the top bar. You can turn on **Wrap Lines**, or use **Text Size** to make the text bigger or smaller. For Markdown files, tap **Preview Markdown** to see the file formatted.
+
+If a file changes outside the editor while you have edits open, for example from the terminal, Lectra asks whether to **Reload File** or **Keep Mine**.
 
 ### Tabs and split view
 
 - To switch tabs, tap a tab, or press <kbd>⌘</kbd> <kbd>Shift</kbd> <kbd>]</kbd> and <kbd>⌘</kbd> <kbd>Shift</kbd> <kbd>[</kbd>.
-- To close a tab, press and hold it and tap **Close Tab**, or press <kbd>⌘</kbd> <kbd>W</kbd>.
-- To see two files side by side, press and hold a tab and tap **Open to the Side**, or press <kbd>⌘</kbd> <kbd>&#92;</kbd>. This option isn't available on narrow screens.
+- To close tabs, press and hold a tab, and then tap **Close**, **Close Others**, or **Close All**. You can also press <kbd>⌘</kbd> <kbd>W</kbd>.
+- To see two files side by side, press and hold a tab or a file, and then tap **Open to the Side**. You can also tap **More** > **Split Editor**, or press <kbd>⌘</kbd> <kbd>&#92;</kbd>. Split view isn't available on narrow screens.
 
 ## Find your way around
 
 | To | Do this |
 |---|---|
-| Open a file by name | Press <kbd>⌘</kbd> <kbd>P</kbd>, and then type in **Go to file…**. |
-| Run a command | Press <kbd>⌘</kbd> <kbd>Shift</kbd> <kbd>P</kbd>, and then type in **Run a command…**. |
-| Find and replace in the file | Press <kbd>⌘</kbd> <kbd>F</kbd>. Options include matching case, regular expressions, whole words, and **replace all**. |
-| Search every file in the project | Press <kbd>⌘</kbd> <kbd>Shift</kbd> <kbd>F</kbd>, and then type in **Search in project…**. Tap a result to open it. |
-| Jump to a function or heading | Tap **Go to Symbol** in the top bar, or press <kbd>⌘</kbd> <kbd>Shift</kbd> <kbd>O</kbd>. |
-| Go to a line | Press <kbd>⌘</kbd> <kbd>L</kbd>, type a line number, and then tap **Go**. |
+| Open a file by name | Tap **More** > **Find a File**, or press <kbd>⌘</kbd> <kbd>P</kbd>. Type part of the name. |
+| Search every file in the project | Tap **More** > **Find in Project**, or press <kbd>⌘</kbd> <kbd>Shift</kbd> <kbd>F</kbd>. Tap **Aa** to match case. Tap a result to open it at that line. |
+| Find and replace in the file | Tap **More** > **Find and Replace**. |
+| Go to a line | Tap **More** > **Go to Line…**, or press <kbd>Control</kbd> <kbd>G</kbd>. Type a line number, and then tap **Go**. |
+| Find the open file in the list | Tap **More** > **Reveal in Files**. |
 
-Project search ignores case, skips hidden folders and very large files, and shows up to 800 results.
+<Note>
+  Project search shows up to 1,000 matches and skips files larger than 1 MB and folders such as `.git`.
+</Note>
 
-### Command palette commands
+## Run code
 
-The command palette (<kbd>⌘</kbd> <kbd>Shift</kbd> <kbd>P</kbd>) lists these commands:
+To run a Python file, open it, and then tap **Run** (the play button) in the top bar, or press <kbd>⌘</kbd> <kbd>R</kbd>. What the file prints appears in the **Output** tab under the code. To stop it, tap **Stop**.
 
-- **New File**
-- **Show Terminal** or **Hide Terminal**
-- **Show Sidebar** or **Hide Sidebar**
-- **Sync with GitHub**
-- **Refresh Files**
-- **Search in Files**
-- **Source Control**
-- **Go to Symbol**
-- **Go to Line**
-- **Save**
-- **Close Tab**
-- **Open to the Side** or **Close Split**
-
-## Run code and commands
-
-Each project has a terminal that opens in the project's folder. Tap the terminal button in the top bar, or press <kbd>⌘</kbd> <kbd>&#96;</kbd>. Drag the handle above the terminal to resize it.
-
-There's no Run button in the editor. To run a Python file, type `python` followed by the file name in the terminal, such as `python main.py`. To learn more, see [Run Python](/lectra/python) and [Use the terminal](/lectra/terminal).
-
-Jupyter notebooks (`.ipynb` files) in a project open in the notebook editor when you tap them. To learn more, see [Use Jupyter notebooks](/lectra/jupyter-notebooks).
+To run other commands, use the project's terminal. Tap **Show Terminal** in the top bar, or press <kbd>⌘</kbd> <kbd>J</kbd>. The terminal opens in the project's folder. Drag the handle above it to resize it. To learn more, see [Use the terminal](/lectra/terminal) and [Run Python](/lectra/python).
 
 ## Track changes with Git
 
-The top bar has buttons for version control:
-
-- **Start Version Control** (+): appears when the project isn't tracked yet. Tap it to start keeping a history of changes.
-- **Source Control** (<kbd>Control</kbd> <kbd>Shift</kbd> <kbd>G</kbd>): see changed files, stage them, and commit.
-- **Sync to GitHub**: appears in projects that use Git. Commits all your changes and syncs them with GitHub in one step.
-
-To learn more, see [Use Git](/lectra/git).
+Tap **Show Git** (the branch button) in the top bar, or press <kbd>⌘</kbd> <kbd>Shift</kbd> <kbd>G</kbd>. The top bar also shows the current branch and how many files changed. From the Git panel, you can stage and commit changes, switch branches, and push and pull. To learn more, see [Use Git](/lectra/git).
 
 ## Keyboard shortcuts
 
 | Shortcut | What it does |
 |---|---|
-| <kbd>⌘</kbd> <kbd>P</kbd> | Go to file |
-| <kbd>⌘</kbd> <kbd>Shift</kbd> <kbd>P</kbd> | Command palette |
 | <kbd>⌘</kbd> <kbd>S</kbd> | Save |
+| <kbd>⌘</kbd> <kbd>P</kbd> | Find a file |
+| <kbd>⌘</kbd> <kbd>Shift</kbd> <kbd>F</kbd> | Find in project |
 | <kbd>⌘</kbd> <kbd>N</kbd> | New file |
 | <kbd>⌘</kbd> <kbd>W</kbd> | Close tab |
-| <kbd>⌘</kbd> <kbd>Shift</kbd> <kbd>]</kbd> | Next tab |
-| <kbd>⌘</kbd> <kbd>Shift</kbd> <kbd>[</kbd> | Previous tab |
+| <kbd>⌘</kbd> <kbd>Shift</kbd> <kbd>W</kbd> | Close project |
+| <kbd>⌘</kbd> <kbd>Shift</kbd> <kbd>]</kbd> or <kbd>Control</kbd> <kbd>Tab</kbd> | Next tab |
+| <kbd>⌘</kbd> <kbd>Shift</kbd> <kbd>[</kbd> or <kbd>Control</kbd> <kbd>Shift</kbd> <kbd>Tab</kbd> | Previous tab |
 | <kbd>⌘</kbd> <kbd>B</kbd> | Show or hide the file list |
-| <kbd>⌘</kbd> <kbd>&#92;</kbd> | Open to the side, or close the split |
-| <kbd>⌘</kbd> <kbd>F</kbd> | Find and replace in the file |
-| <kbd>⌘</kbd> <kbd>Shift</kbd> <kbd>F</kbd> | Search in files |
-| <kbd>⌘</kbd> <kbd>Shift</kbd> <kbd>O</kbd> | Go to symbol |
-| <kbd>⌘</kbd> <kbd>L</kbd> | Go to line |
-| <kbd>⌘</kbd> <kbd>&#96;</kbd> | Show or hide the terminal |
-| <kbd>Control</kbd> <kbd>Shift</kbd> <kbd>G</kbd> | Source control |
+| <kbd>⌘</kbd> <kbd>&#92;</kbd> | Split the editor, or close the split |
+| <kbd>Control</kbd> <kbd>G</kbd> | Go to line |
+| <kbd>⌘</kbd> <kbd>R</kbd> | Run the Python file |
+| <kbd>⌘</kbd> <kbd>J</kbd> | Show or hide the terminal |
+| <kbd>⌘</kbd> <kbd>Shift</kbd> <kbd>G</kbd> | Show Git |
+| <kbd>⌘</kbd> <kbd>Shift</kbd> <kbd>V</kbd> | Preview Markdown |
+| <kbd>⌘</kbd> <kbd>+</kbd>, <kbd>⌘</kbd> <kbd>-</kbd>, <kbd>⌘</kbd> <kbd>0</kbd> | Bigger, smaller, or default text size |
 
 ## Limits
 
-- The file list can create files but not rename, move, or delete them. Use the terminal for those.
-- You can't import a folder from the Files app as a project. Create a project, or clone one from GitHub.
-- Binary files, such as images, don't open in the editor.
-- Code completion offers only basic suggestions, such as words already in the file.
+- Importing a folder from the Files app copies it. Changes you make in Lectra don't change the original folder.
+- Files larger than 2 MB open read-only. Files larger than 12 MB don't open in the editor.
+- Only Python files have a **Run** button. Run other code over SSH from the terminal.
 
 ## Related
 

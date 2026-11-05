@@ -1,93 +1,71 @@
 ---
 title: "Go back to an earlier version"
-description: "Use History to see earlier versions of your handwriting in a document and go back to one."
+description: "Use Version History to see earlier versions of a document and restore one."
 sidebarTitle: "Version history"
 ---
 
-As you write, Lectra keeps restore points for each document. If you erase something by mistake, or want a page the way it looked an hour ago, you can open **History**, look at an earlier point, and go back to it. Going back never deletes anything: where you are now is kept too, so you can return to it.
+As you work, Lectra keeps earlier versions of each document. If you erase something by mistake, or want a page the way it looked an hour ago, you can open **Version History** and restore an earlier version. Restoring never deletes anything: what you have now is kept as a version first, so you can return to it.
 
-<Note>
-  Restore points cover your handwriting and drawings: pen, highlighter, and shapes. Typed text boxes and images aren't part of a restore point, so going back doesn't change them.
-</Note>
+A version covers everything you added to the document, such as handwriting, highlights, shapes, text boxes, and images.
 
-## Open History
+## Open Version History
 
 <Steps>
   <Step title="Open the document">
     In your library, tap the document to open it.
   </Step>
-  <Step title="Open the More actions menu">
-    In the editor's top bar, tap **More actions** (the ellipsis button).
+  <Step title="Open the More menu">
+    In the editor's top bar, tap **More** (•••).
   </Step>
-  <Step title="Tap History">
-    Tap **History**. A list of restore points opens, newest first.
+  <Step title="Tap Version History">
+    Tap **Version History**. A list of versions opens, newest first.
   </Step>
 </Steps>
 
-If the document is new, the list is empty and says that points will appear as you write.
+If the document has no versions yet, the list says **No earlier versions yet**.
 
 ## Read the list
 
-Each row shows what kind of point it is, how many marks the document had, and which pages had marks.
+Each row shows a preview of the first page, the date and time of the version, why Lectra kept it, and how many pages and strokes the document had.
 
-| Label | When Lectra makes it |
+| Label | When Lectra keeps it |
 |---|---|
-| **Saved** | When the document saves. Lectra keeps at most one of these every five minutes, so frequent saves don't push older points out. |
-| **Along the way** | Automatically, after you add a large number of marks. |
-| **Before going back** | Right before you go back to an earlier point, so you can undo the change. |
-| **Went back** | The result of going back to an earlier point. |
+| **Closed** | When you close a document you changed. |
+| **While working** | Every so often during a long session, at most every 15 minutes. |
+| **Before a restore** | Right before you restore an earlier version, so you can undo the change. |
+| **Before an import** | Right before you scan pages into the document. |
 
-The newest point is marked **Now**, because that is how the document looks already. Every other point shows **Look**.
-
-## Look at an earlier point
+## Restore an earlier version
 
 <Steps>
-  <Step title="Open a restore point">
-    In **History**, tap a row that shows **Look**. A preview of that point opens.
-  </Step>
-  <Step title="Choose a page">
-    Use the **Page** picker to look at each page as it was.
-  </Step>
-</Steps>
-
-If a page can't be previewed, the preview says so. Going back still brings that page along.
-
-## Go back to an earlier point
-
-<Steps>
-  <Step title="Choose the point">
-    In **History**, tap the point you want to preview it, or swipe left on its row.
-  </Step>
-  <Step title="Go back">
-    Tap **Go back** in the preview's toolbar or on the row.
+  <Step title="Choose the version">
+    In **Version History**, find the version you want, and then tap **Restore** on its row.
   </Step>
   <Step title="Confirm">
-    In the confirmation, tap **Go back** again. Your pages return to how they looked at that point.
+    In **Restore this version?**, tap **Restore Version**. Your document returns to how it looked in that version.
   </Step>
 </Steps>
 
-Lectra adds a **Before going back** point first, then a **Went back** point. To undo the change, open **History** again and go back to the **Before going back** point.
+Lectra keeps your current pages as a **Before a restore** version first. To undo the change, open **Version History** again and restore that version.
 
 ## Limits
 
 <Note>
-  - Lectra keeps up to 20 restore points for each document.
-  - Restore points older than 30 days are removed, but Lectra always keeps at least the 3 newest points, however old they are.
-  - Restore points are stored on your iPad only. They aren't part of your backup, and they aren't included when you export or share a document.
+  - Lectra keeps up to 20 versions of each document.
+  - Versions older than 30 days are removed, but Lectra always keeps at least the 3 newest versions, however old they are.
+  - Versions are stored on this device only. They aren't part of your backup.
 </Note>
+
+For complete copies of a document that you can restore as a new document, see [On-device backups](/lectra/backups#on-device-backups).
 
 ## Get back marks after Lectra closes unexpectedly
 
-Lectra saves each stroke as soon as you lift Apple Pencil. If Lectra closes before the document finishes saving, for example because your iPad restarts, the next time you open that document Lectra checks for marks that didn't make it into the last save.
+Lectra saves your work as you go. If Lectra closes before a document finishes saving, for example because your iPad restarts, the next time you open that document Lectra checks for changes that didn't make it into the last save.
 
-If it finds any, you see **Some marks weren't saved**, with a message such as "Lectra closed before 3 marks on page 2 were saved. Want them back?"
+If it finds any, a banner says, for example, "Lectra kept 3 changes from your last session that weren't saved."
 
-- Tap **Bring them back** to add the marks to the page. Lectra confirms with "Your marks are back."
-- Tap **Leave them out** to keep the document as it was last saved.
-
-<Note>
-  A stroke you were still drawing at the moment Lectra closed can't be recovered. Every finished stroke can.
-</Note>
+- Tap **Restore** to add the changes back.
+- Tap **Discard** to keep the document as it was last saved.
 
 ## Related
 

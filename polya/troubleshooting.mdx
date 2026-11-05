@@ -1,6 +1,6 @@
 ---
 title: "Troubleshoot Polya"
-description: "Fix common problems with signing in, importing courses, chat, the Study tab, and the ChatGPT and Claude connectors."
+description: "Fix common problems with signing in, importing courses, chat and photos, the Study tab and exam coach, and the ChatGPT and Claude connectors."
 sidebarTitle: "Troubleshooting"
 ---
 
@@ -52,6 +52,7 @@ Find your problem in the following sections. Each one lists what you see and wha
   </Accordion>
   <Accordion title="Some materials from Canvas are missing">
     - Polya brings in only PDF files from Canvas. Save Word or PowerPoint files as PDFs and [upload them](/polya/materials#upload-your-own-files).
+    - A PDF over 30 MB shows **Couldn't read**. Upload only the chapters or pages you need.
     - If your instructor hides a part of the course, such as Files, Polya may not be able to see it.
     - If the course changed since you added it, select **Check for updates** on the **Materials** tab. See [Check for updates](/polya/materials#check-for-updates).
   </Accordion>
@@ -69,6 +70,7 @@ Polya couldn't read the item. Try the following:
 
 - **For an item from Canvas or a course website**, select **Check for updates** on the **Materials** tab. Polya tries items that couldn't be read again.
 - **For a file you uploaded**, check that it opens on your computer, then upload it again. If it's a PDF that was printed from another app, export it again as a PDF first.
+- **For a PDF over 30 MB**, upload only the chapters or pages you need.
 - **For a Google file on a course website**, it may be shared only with your school's Google accounts. Polya can't open those. Download it as a PDF and upload it.
 
 ## A file shows Scanned — skipped
@@ -102,6 +104,12 @@ To make room, remove courses you no longer need from Polya, or free up space in 
   <Accordion title="Practice mode showed an answer key">
     Polya recognizes answer keys by their file names. Files named with words like "solutions", "answers", or "soln" are hidden in Practice mode. An answer key with a different name isn't recognized. If you uploaded it, upload it again with "solutions" in the name.
   </Accordion>
+  <Accordion title="My photo won't add to a message">
+    You can add up to 4 photos to one message and 60 photos a day, across chat and the exam coach. Only photos can be added; to add a PDF, [upload it](/polya/materials#upload-your-own-files) on the **Materials** tab. If your storage is full, see [Storage is full](#storage-is-full).
+  </Accordion>
+  <Accordion title="Polya says it can't see part of my file">
+    Polya couldn't read a figure, image, or diagram in that file. Describe what it shows, or [add a photo](/polya/chat#add-photos-to-a-message) of it to your question.
+  </Accordion>
   <Accordion title="A cited PDF doesn't show on my phone">
     Phone browsers often can't show a PDF inside the page. Select **Open the PDF ↗** to open it in its own tab.
   </Accordion>
@@ -111,7 +119,28 @@ To make room, remove courses you no longer need from Polya, or free up space in 
 
 <AccordionGroup>
   <Accordion title="Suggest topics doesn't appear">
-    **Suggest topics** only shows while the exam has no topics. If you've already added topics, edit the map yourself with **Edit**, or add topics with **Add**.
+    **Suggest topics** is in the exam's details, and only shows while the exam has no topics. If you've already added topics, edit the map yourself with **Edit**, or add topics with **Add**. See [Edit the topic map](/polya/study#edit-the-topic-map).
+  </Accordion>
+  <Accordion title="I can't find Exam details or my plan on my phone">
+    On narrow screens, select **Plan & progress** at the top of the exam page to see your plan, progress, and mistakes. To open the exam's details, select **+ Add materials** below the message box.
+  </Accordion>
+  <Accordion title="There's no Mock exam button on my phone">
+    On a phone, ask the coach for a mock exam in a message, like "I'd like a timed mock exam." See [Take a mock exam](/polya/study#take-a-mock-exam).
+  </Accordion>
+  <Accordion title="A mock exam is still being written">
+    Polya writes each question and checks every answer twice, so a mock exam can take a few minutes. You can leave the page and come back. If Polya says **Writing questions is taking longer than usual. Try again in a moment; nothing is lost.**, select **Try again**.
+  </Accordion>
+  <Accordion title="I left a mock exam and the clock kept running">
+    The clock keeps running if you leave, like a real exam. Open the exam and select **Resume mock**. When time runs out, Polya hands the mock exam in for you.
+  </Accordion>
+  <Accordion title="A topic went back to Needs review">
+    An exam-ready topic moves to **Needs review** when you don't get your latest question on it fully right, or when you haven't practiced it for three days. Practice it again to bring it back. See [Topic stages](/polya/study#topic-stages).
+  </Accordion>
+  <Accordion title="A written answer's score looks wrong">
+    Written answers are scored by AI against a list of points a full answer needs, and the score can be wrong. Open **A full-marks answer** to compare, and tell the coach what you think it missed.
+  </Accordion>
+  <Accordion title="You've reached today's coaching limit. It resets tomorrow.">
+    The exam coach has a daily limit. You can still practice with **Drill weak spots**, and your plan and progress are saved.
   </Accordion>
   <Accordion title="Polya couldn't find clear topics for this exam">
     Select **Edit details** and paste what the exam covers in **What it covers**, or mark the formula sheet under **Formula sheet & past exams**. Then select **Suggest topics** again.
@@ -159,12 +188,18 @@ To make room, remove courses you no longer need from Polya, or free up space in 
 | --- | --- |
 | Chat messages | 40 per hour and 100 per day, per account |
 | Length of one chat question | 8,000 characters |
+| Photos in one message | 4 |
+| Photos per day, across chat and the exam coach | 60 |
 | Uploaded PDF | 30 MB and 300 pages per file |
-| Upload file types | `.pdf`, `.txt`, `.json`, `.vtt`, `.srt` |
-| File types brought in from Canvas | PDF only |
+| Uploaded photo | 5 MB, after Polya shrinks it |
+| Upload file types | `.pdf`, photos, `.txt`, `.json`, `.vtt`, `.srt` |
+| File types brought in from Canvas | PDF only, up to 30 MB per file |
 | Pages read from a course website | About 120 |
 | PDF pages read per account per day | 10,000, then the rest waits until the next day |
+| Exam coach replies | 60 per hour and about 100 per day, per account |
 | New practice question requests | About 8 per day |
+| Written answers checked | About 60 per day |
+| Mock exams set up | 3 per day |
 | **Suggest topics** | About 6 per day |
 | Connector search question | 2,000 characters |
 

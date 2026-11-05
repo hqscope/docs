@@ -4,184 +4,163 @@ description: "Connect GitHub, clone repositories, commit changes, and push and p
 sidebarTitle: "Git"
 ---
 
-Lectra includes Git, so you can keep a history of your project, clone a course's starter code, and push your work to GitHub from your iPad. You can use Git with buttons in the code editor or with the `git` command in the terminal. Commits, staging, branches, and diffs work offline. Cloning, pulling, and pushing need an internet connection.
+Lectra includes Git, so you can keep a history of your project, clone a course's starter code, and push your work to GitHub from your iPad. You can use Git from the **Git** panel in the code editor or with the `git` command in the terminal. Commits, staging, branches, and history work offline. Cloning, fetching, pulling, and pushing need an internet connection.
 
 ## Before you begin
 
 - **To use Git on your own projects**: nothing extra.
-- **To clone private repositories or push to GitHub**: sign in to Lectra, and then connect your GitHub account, as described in [Connect GitHub](#connect-github).
-- **Remotes must use HTTPS**: addresses that start with `https://`. SSH addresses, such as `git@github.com:…`, aren't supported.
+- **To clone public repositories**: nothing extra. You don't need an account.
+- **To clone private repositories or push to GitHub**: connect your GitHub account with a personal access token, as described in [Connect GitHub](#connect-github).
 
 ## Connect GitHub
 
-Lectra uses your GitHub access to list your repositories, clone private ones, and push. You need to be signed in to Lectra first.
+Lectra connects to GitHub with a personal access token that you create on GitHub. You don't need to sign in to Lectra.
 
-You can connect from either of these places:
+<Steps>
+  <Step title="Open Connect GitHub">
+    On the **Projects** screen, tap **Connect GitHub**. You can also connect from the **Clone Repository** sheet, or from the Git panel when a push or pull asks for credentials.
+  </Step>
+  <Step title="Create a token on GitHub">
+    Tap **Create a token on GitHub**. Give the token the `repo` scope. For a fine-grained token, give it read and write access to Contents.
+  </Step>
+  <Step title="Enter it in Lectra">
+    Paste the token into **Personal access token**, and then tap **Connect**.
+  </Step>
+</Steps>
 
-- **The Clone a Repo sheet**: in your library, tap **Projects** > **New** > **Clone a Repo**.
-- **The terminal**: tap **Connect GitHub** in the terminal's header.
-
-Then choose how to connect:
-
-<Tabs>
-  <Tab title="Sign in with GitHub">
-    Tap **Connect with GitHub**, sign in to GitHub, and allow access. When you return to Lectra, your repositories load.
-  </Tab>
-  <Tab title="Use a personal access token">
-    <Steps>
-      <Step title="Create a token on GitHub">
-        In your GitHub account settings, create a personal access token with access to the repositories you want to use.
-      </Step>
-      <Step title="Enter it in Lectra">
-        In the **Clone a Repo** sheet, tap **Use a personal access token**. Paste the token, and then tap **Save**.
-      </Step>
-    </Steps>
-  </Tab>
-</Tabs>
-
-When GitHub is connected, the terminal's header shows **GitHub** with a green dot. Lectra keeps your GitHub access on this iPad, for your Lectra account only. If you sign out of Lectra, it stops using it. To remove access completely, revoke it or delete the token in your GitHub account settings.
-
-<Note>
-  Lectra uses your GitHub access only for repositories on github.com. You can clone public repositories from other sites with `git clone` in the terminal, but you can't push to them.
-</Note>
+When GitHub is connected, the **Projects** screen shows **GitHub Connected**. The token stays on this iPad and is sent only to GitHub. To remove it, tap **GitHub Connected**, and then tap **Disconnect GitHub**. Your projects and commits stay. To revoke the token completely, delete it in your GitHub account settings.
 
 ## Clone a repository
 
 <Tabs>
-  <Tab title="From your GitHub list">
+  <Tab title="From the Projects screen">
     <Steps>
-      <Step title="Open Clone a Repo">
-        In your library, tap **Projects** > **New** > **Clone a Repo**.
+      <Step title="Open Clone Repository">
+        On the **Projects** screen, tap **Add Project** (+) > **Clone Repository**. In your library, you can also tap **New** > **Clone Repository**.
       </Step>
-      <Step title="Pick a repository">
-        After **Loading your repositories…**, tap a repository in the list. A lock marks private ones.
+      <Step title="Choose the repository">
+        Under **Clone from**, choose **Address** and type the repository's address, such as `https://github.com/owner/name` or `owner/name`. If GitHub is connected, you can choose **GitHub** instead and pick from your repositories. A lock marks private ones.
       </Step>
-      <Step title="Open it">
-        When cloning finishes, the repository appears in the **Projects** tab. Tap it to open it in the code editor.
+      <Step title="Choose how much to copy">
+        By default, Lectra copies only the latest commit, which is faster for large repositories. To copy every commit, so that history and branches work offline, turn on **Download full history**.
+      </Step>
+      <Step title="Clone it">
+        Tap **Clone Repository**. Keep Lectra open until the clone finishes. The project then appears on the **Projects** screen.
       </Step>
     </Steps>
-    This copies only the latest version of the repository's default branch, without its earlier history. To get the full history or another branch, use `git clone` in the terminal.
   </Tab>
   <Tab title="With the terminal">
-    In a terminal, type `git clone` followed by the repository's HTTPS address:
+    In a terminal, type `git clone` followed by the repository's address:
 
     ```bash
     git clone https://github.com/username/repository.git
     ```
 
-    Lectra puts the copy in your `Projects` folder and says "Cloned into Projects/" followed by its name. If that name is taken, Lectra adds a number. You can add `-b branch-name` to clone a specific branch, or `--depth 1` to copy only the latest version.
+    You can add `-b branch-name` to clone a specific branch, or `--depth 1` to copy only the latest commit.
   </Tab>
 </Tabs>
 
 ## Set your name for commits
 
-Each commit records who made it. Unless you set your name, Lectra records commits as "Lectra". To use your own name and email, open the project's terminal and type:
+Each commit records who made it. If GitHub is connected, Lectra uses your GitHub name and email. To use a different name and email:
 
-```bash
-git config user.name "Your Name"
-git config user.email "you@example.com"
-```
+- **In the Git panel**: tap **Set name and email**, or tap **More** > **Name and Email…**. Type your name and email, and then tap **Save**. To use them in every project, turn on **Use for every project**.
+- **In the terminal**: type `git config user.name "Your Name"` and `git config user.email "you@example.com"`. Add `--global` to set them for every project.
 
-Set these once in each repository. Lectra doesn't support `git config --global`.
-
-## Commit changes in the code editor
+## Commit changes
 
 <Steps>
-  <Step title="Open Source Control">
-    In an open project, tap **Source Control** (the branch button) in the top bar, or press <kbd>Control</kbd> <kbd>Shift</kbd> <kbd>G</kbd>.
+  <Step title="Open the Git panel">
+    In an open project, tap **Show Git** (the branch button) in the top bar, or press <kbd>⌘</kbd> <kbd>Shift</kbd> <kbd>G</kbd>.
   </Step>
-  <Step title="Start tracking, if needed">
-    If the panel says **Not tracked yet**, tap **Start Version Control**. Lectra starts keeping a history of the project.
+  <Step title="Start a repository, if needed">
+    If the panel says **Not tracked by Git**, tap **Start Repository**.
   </Step>
   <Step title="Review your changes">
-    Changed files are listed under **Changes**. Tap a file to see what changed in it.
+    On the **Changes** tab, tap a file to see what changed in it. When nothing has changed, the panel says **No changes**.
   </Step>
   <Step title="Stage files">
-    Tap **+** (**Stage**) next to each file you want to include. It moves to **Staged Changes**. Tap **−** (**Unstage**) to take it back out.
+    Tap **Stage** (+) next to each file that you want to include. To take a file back out, tap **Unstage** (−). You can also swipe left on a file to stage or unstage it. To throw away a file's changes, swipe right on it, and then tap **Discard**.
   </Step>
   <Step title="Commit">
-    Type a description in **Commit message**, and then tap **Commit** followed by the number of files. When nothing is left to commit, the panel says **Working tree clean**.
+    Type a description in **Commit message**, and then tap **Commit**. If you didn't stage anything, the button says **Commit All** and includes every change.
   </Step>
 </Steps>
 
-To switch to another branch that already exists, use the branch menu at the top of the panel. To create a branch, use `git switch -c branch-name` in the terminal.
+To see earlier commits, tap the **History** tab. Tap a commit to see the files it changed.
 
-## Sync with GitHub
+## Work with branches
 
-**Sync to GitHub** saves your work to GitHub in one step. It commits every change in the project, gets any new changes from GitHub, and then pushes.
+Tap the branch name at the top of the Git panel to switch to another branch. From the same menu, tap **New Branch…** to create one. Your changes come with you to the new branch. To delete a branch, tap **Delete Branch** in the same menu, and then choose the branch. You can't delete the branch you're on.
 
-<Steps>
-  <Step title="Open the project">
-    Open a project that you cloned from GitHub.
-  </Step>
-  <Step title="Tap Sync to GitHub">
-    Tap **Sync to GitHub** (the circular arrows) in the top bar. You can also choose **Sync with GitHub** in the command palette.
-  </Step>
-  <Step title="Check the result">
-    Lectra shows **Synced** when it's done, or **Couldn't Sync** with the reason.
-  </Step>
-</Steps>
+## Push and pull
 
-Sync commits with the message "Sync from Lectra" followed by the date. If you want your own commit messages, commit in **Source Control** first, and then sync.
+The Git panel shows whether your branch is **Up to date** or has commits to push or pull.
 
-If GitHub has changes that conflict with yours, sync stops and says "Sync paused: changes on GitHub conflict with local edits." Open the project's terminal, type `git status` to see the conflicting files, fix them, and then sync again.
+- **Publish**: sends a branch to the remote for the first time.
+- **Push**: sends your commits. The button shows how many are waiting.
+- **Pull**: gets new commits from the remote.
+- **Fetch**: in **More**, checks the remote for new commits without applying them.
+
+If the project has no remote, the panel says **No remote**. Tap **Add…**, and then type the repository's address. An empty repository on GitHub works well.
+
+<Note>
+  Pull only works when your branch has no commits of its own that the remote doesn't have. If both have new commits, Lectra says the branches have diverged and doesn't merge them. Lectra never force-pushes.
+</Note>
 
 ## Use Git in the terminal
 
-The terminal's `git` command supports these subcommands:
+The terminal's `git` command supports these subcommands. Type `git help` to see them in the terminal.
 
 | Subcommand | What it supports |
 |---|---|
+| `clone` | Copy a repository. `--depth` and `-b` are supported. |
 | `init` | Start a repository. `-b` sets the first branch's name. |
-| `clone` | Copy a repository. `--depth`, `-b` or `--branch`, and `--single-branch`. |
-| `status` | Show changes. `-s` for short output, `-b` to show the branch. |
-| `add` | Stage files. Paths, `.`, `*`, and `-A`. |
-| `rm` | Remove files from the repository. |
-| `restore` | Undo changes. `--staged`, `--worktree`, and `--source`. |
-| `commit` | Commit staged changes. Use `-m "message"`. |
-| `log` | Show history. `-n` for the number of commits, up to 100. `--oneline` for short output. |
-| `diff` | Show changes. `--name-only`, `--stat`, and paths. |
-| `show` | Show a commit's details, without its changes. |
-| `branch` | List, create, or delete (`-d`, `-D`) branches. |
+| `status` | Show changes. `-s` for short output. |
+| `add` | Stage files. Paths, `.`, and `-A`. |
+| `restore` | Undo changes. `--staged` unstages. |
+| `rm` | Remove files from the repository. `--cached` keeps them on your iPad. |
+| `reset` | Unstage files. |
+| `diff` | Show changes. `--staged`, `--stat`, and paths. |
+| `log` | Show history. `--oneline` and `-n` for the number of commits. |
+| `rev-parse` | Show a commit ID or the current branch name. |
+| `commit` | Commit changes. Use `-m "message"`. `-a` includes every changed file. |
+| `branch` | List (`-a`, `-r`), create, rename (`-m`), or delete (`-d`) branches. |
 | `checkout` | Switch branches (`-b` creates one), or restore files with `-- paths`. |
 | `switch` | Switch branches. `-c` creates one. |
-| `tag` | List, create, or delete (`-d`) tags. |
+| `stash` | Set changes aside and bring them back: `push`, `pop`, `apply`, `drop`, `list`, and `clear`. |
+| `remote` | List (`-v`), `add`, `remove`, and `get-url` remotes. |
 | `fetch` | Get changes from a remote without applying them. |
-| `pull` | Get and apply changes. Only works when your branch has no new commits of its own. |
-| `push` | Send commits. `-u` sets the upstream branch. `-f` forces the push. |
-| `remote` | List (`-v`), `add`, `set-url`, `get-url`, and `remove` remotes. |
-| `config` | Read or set a setting for this repository. |
-| `rev-parse`, `version` | Show a commit ID, or the Git version. |
+| `pull` | Get and apply changes, when no merge is needed. |
+| `push` | Send commits. |
+| `config` | Read or set `user.name` and `user.email`. `--global` sets them for every project. |
 
 To learn more about the terminal, see [Use the terminal](/lectra/terminal).
 
 ## Limits
 
-- Remotes must use HTTPS. SSH remotes aren't supported.
-- `rebase`, `stash`, `merge`, submodules, and Git LFS aren't available.
-- `git pull` in the terminal works only when it doesn't need to merge. **Sync to GitHub** can merge.
-- Settings apply to one repository at a time. `--global` and `--system` aren't supported.
-- Lectra can push only to github.com.
-- The **Source Control** panel commits and switches branches. To pull or push, use **Sync to GitHub** or the terminal.
+- `merge`, `rebase`, `cherry-pick`, `revert`, `tag`, `show`, `blame`, `clean`, `mv`, and submodules aren't available.
+- Pull only fast-forwards. There's no way to merge diverged branches on your iPad.
+- Force-pushing and amending commits aren't available.
+- Git uses HTTPS addresses. If you type a GitHub SSH address, such as `git@github.com:owner/name.git`, Lectra uses its HTTPS address instead.
+- Your GitHub token is used only for github.com.
+- Git works on projects in Lectra. To work on a folder from the Files app, import it first. Lectra copies it into **Projects**.
 
 If you need full Git, you can connect to another computer with `ssh` from the terminal. To learn how, see [Use the terminal](/lectra/terminal#connect-to-another-computer-with-ssh).
 
 ## Troubleshooting
 
 <AccordionGroup>
-  <Accordion title="“Sign in to Lectra first, then connect GitHub.”">
-    Connecting GitHub needs a Lectra account. Sign in to Lectra, and then connect GitHub again.
+  <Accordion title="“Commits need a name and email”">
+    Set your name and email as described in [Set your name for commits](#set-your-name-for-commits), and then commit again.
   </Accordion>
-  <Accordion title="“SSH Git remotes are not supported”">
-    Use the repository's HTTPS address instead. To change an existing remote, type `git remote set-url origin https://github.com/username/repository.git`.
+  <Accordion title="“The remote asked for credentials”">
+    The repository is private, or you're pushing to it. Tap **Connect GitHub**, and connect an account with access to the repository. Your commits are safe on your iPad.
   </Accordion>
-  <Accordion title="“This project has no 'origin' remote to sync with”">
-    **Sync to GitHub** needs a remote named `origin`. In the project's terminal, type `git remote add origin` followed by the repository's HTTPS address.
+  <Accordion title="The branches have diverged">
+    Both your branch and the remote have new commits, and Lectra can't merge them. To keep your work, create a new branch and push it, and then merge the branches on GitHub.
   </Accordion>
-  <Accordion title="Push or clone fails for a private repository">
-    Make sure GitHub is connected. The terminal's header shows **GitHub** with a green dot when it is. If you use a personal access token, check that it can access the repository.
-  </Accordion>
-  <Accordion title="“git … is not supported by Lectra's local Git runtime yet”">
+  <Accordion title="“git … isn't available here”">
     That Git command isn't available on the iPad. Check [Limits](#limits) for alternatives.
   </Accordion>
 </AccordionGroup>
@@ -190,7 +169,7 @@ If you need full Git, you can connect to another computer with `ssh` from the te
 
 <CardGroup cols={2}>
   <Card title="Use the code editor" icon="code" href="/lectra/code-editor">
-    Edit project files and use Source Control.
+    Edit project files and use the Git panel.
   </Card>
   <Card title="Use the terminal" icon="terminal" href="/lectra/terminal">
     Run `git` and other commands.

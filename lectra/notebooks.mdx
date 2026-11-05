@@ -1,6 +1,6 @@
 ---
 title: "Create notebooks"
-description: "Start a handwritten notebook on blank, lined, grid, dotted, or Cornell paper, and add pages as you go."
+description: "Start a handwritten notebook on blank, ruled, grid, dot, Cornell, or music paper, add pages as you go, and check your work with a Polya Notebook."
 sidebarTitle: "Notebooks"
 ---
 
@@ -14,45 +14,73 @@ A notebook is a document that starts from blank paper instead of a PDF. Use one 
 
 <Steps>
   <Step title="Open the New menu">
-    In your library, tap **New**, then tap **Notebook**. With a keyboard, press <kbd>⌘</kbd> <kbd>N</kbd>.
+    In your library, tap **New**, then tap **New Notebook**. With a keyboard, press <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>N</kbd>.
   </Step>
   <Step title="Name it">
-    In **New Notebook**, type a name in **Name**. If you leave it, the notebook is called "Notebook".
+    In **New Notebook**, type a name in **Name**. If you leave it empty, the notebook is called "Notebook".
   </Step>
   <Step title="Set up the paper">
-    Choose the options you want. The **Preview** shows the result, for example "Lined · Letter · Portrait".
+    Choose the options you want. The **Preview** shows the result, for example "College Ruled · White · Letter · Portrait".
+  </Step>
+  <Step title="Choose how many pages to start with">
+    The notebook starts with 1 page. To start with more, use the **Pages** stepper.
   </Step>
   <Step title="Create it">
     Tap **Create**. The notebook opens, ready to write on.
   </Step>
 </Steps>
 
-New notebooks are saved in the folder you're viewing.
+New notebooks are saved in the folder you're viewing. To make your choices the starting point for every new notebook, turn on **Use for new notebooks** before you tap **Create**.
 
 ### Paper options
 
 | Option | Choices |
 |---|---|
-| **Paper** | **Blank**, **Lined**, **Grid**, **Dotted**, **Cornell** |
-| **Color** | White, Cream, Legal, Charcoal, Black |
+| **Paper** | **Blank**, **Wide Ruled**, **College Ruled**, **Narrow Ruled**, **Grid**, **Fine Grid**, **Dot Grid**, **Cornell**, **Engineering**, **Music Staff** |
+| **Color** | **White**, **Cream**, **Stone**, **Espresso** |
 | **Orientation** | **Portrait**, **Landscape** |
-| **Size** | **Letter**, **A4** |
+| **Size** | **Letter**, **A4**, **A5**, **Screen** |
 
 **Cornell** paper has a header line at the top, a narrow cue column on the left, a wide notes area, and a summary area at the bottom of the page.
 
+You can also set the default paper in **Settings** > **Editor & Pencil** > **New Notebooks**.
+
 ### Other ways to start a notebook
 
-- Touch and hold the Lectra app icon, then tap **New Notebook**.
-- Ask Siri: "Start a new notebook in Lectra" or "Create a notebook in Lectra".
-- Add the **New Notebook** control to Control Center, or the **Quick Actions** widget to your Home Screen. To learn more, see [Add Lectra widgets](/lectra/library#add-lectra-widgets).
+- Ask Siri: "New notebook in Lectra" or "Create a notebook in Lectra".
+- Add the **Quick Actions** widget to your Home Screen. To learn more, see [Add Lectra widgets](/lectra/library#add-lectra-widgets).
 
-### Whiteboard
+## Work problems in a Polya Notebook
 
-The **New** menu also has **Whiteboard**. It opens the same setup as a notebook, with the name "Whiteboard", and creates a page of the size you choose.
+A Polya Notebook is a notebook with Polya beside it. Work a problem by hand, then ask Polya to check the page. Polya points to the first line worth another look and gives hints instead of answers.
+
+<Note>
+  Polya is in preview. It can miss a mistake or flag a line that's fine. Polya uses your own Anthropic API key, which you add in **Settings** > **Agent**. Polya looks at a page only when you tap **Check This Page** or ask a question, and checking needs an internet connection.
+</Note>
+
+<Steps>
+  <Step title="Create a Polya Notebook">
+    In your library, tap **New**, then tap **Polya Notebook**. Set up the paper the same way as any notebook, then tap **Create**.
+  </Step>
+  <Step title="Open Polya">
+    On a wide screen, Polya opens beside the page. Otherwise, tap **Polya** in the top bar.
+  </Step>
+  <Step title="Add your key, if Lectra asks">
+    If you see **Set up Polya**, tap **Open Settings** and add your key. Polya is then ready in every Polya Notebook.
+  </Step>
+  <Step title="Check your work">
+    Write your work on the page, then tap **Check This Page**. Polya says **Recheck line** followed by a line number, or **Nothing flagged on this page.**
+  </Step>
+  <Step title="Get help with a flagged line">
+    Tap **Hint** for a nudge, or **Explain** to learn what went wrong. To see how Polya read your handwriting, open **I read this as**. You can also type a question in **Ask Polya**.
+  </Step>
+</Steps>
+
+Polya looks at the page only when you tap **Check This Page** or ask a question.
 
 ## Add pages
 
-When you reach the end of a notebook, swipe past the last page. Lectra adds a new page with the notebook's paper and shows **New page added**. Tap **Undo** in the message if you didn't want it.
+When you reach the end of a notebook, swipe past the last page. Lectra adds a new page with the same paper and shows **New page added.** This works when pages turn one at a time. To turn it off, go to **Settings** > **Editor & Pencil** and turn off **Add Pages at the End**.
 
 To add a page somewhere else, or in a different style:
 
@@ -60,39 +88,42 @@ To add a page somewhere else, or in a different style:
   <Step title="Go to the page before the new one">
     Go to the page that the new page should follow.
   </Step>
-  <Step title="Open the pages panel">
-    In the top bar, tap **Pages** (or **Page Overview** on a narrower screen).
+  <Step title="Open the page menu">
+    Tap **More** (the ellipsis button), then tap **Page** followed by the page number.
   </Step>
   <Step title="Insert the page">
-    Tap **Insert**, then tap **Blank**, **Lined**, **Grid**, **Dotted**, or **Cornell**.
+    Tap **Insert Blank Page After**, then tap a paper style.
   </Step>
 </Steps>
 
-You can mix paper styles in one notebook, for example lined pages for notes and a grid page for a graph.
+You can mix paper styles in one notebook, for example ruled pages for notes and a grid page for a graph.
 
 ## Change the paper of a page
 
 <Steps>
-  <Step title="Open Paper">
-    In the editor, tap **More actions** (the ellipsis button), then tap **Paper**.
+  <Step title="Open Change Paper">
+    Tap **More** (the ellipsis button), tap **Page** followed by the page number, then tap **Change Paper…**.
   </Step>
   <Step title="Choose the paper and color">
     Under **Paper**, pick a style. Under **Color**, pick a color.
   </Step>
+  <Step title="Choose which pages change">
+    Under **Apply To**, choose **This Page**, the pages you selected, or **All Pages**.
+  </Step>
   <Step title="Apply it">
-    Tap **Apply to Page**.
+    Tap **Apply**.
   </Step>
 </Steps>
 
-The change applies to the current page. If it's the last page, new pages you add afterward use the same paper.
+The page size and orientation stay the same, so your writing stays exactly where it is. You can undo the change.
 
 ## Add paper to a PDF
 
-You can also add notebook pages to any PDF, such as a blank page after each lecture slide. Open the PDF, then insert a page as described in [Add pages](#add-pages).
+You can also add notebook pages to any PDF, such as a blank page after a lecture slide. Open the PDF, then insert a page as described in [Add pages](#add-pages). PDF pages keep their own look when you change paper.
 
 ## Share or print a notebook
 
-A notebook exports like any other document. To send it as a PDF, tap **Share** in the top bar. To print it, tap the notebook's title, then tap **Print**. To learn more, see [Export and share](/lectra/export-and-share).
+A notebook exports like any other document. To learn more, see [Export and share](/lectra/export-and-share).
 
 ## Related
 

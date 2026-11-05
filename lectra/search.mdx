@@ -1,113 +1,129 @@
 ---
 title: "Search your library"
-description: "Find documents by title or by the words inside them, including your handwriting, typed notes, and scanned pages."
+description: "Find documents by title or by the words inside them, including your handwriting, typed notes, and scanned pages, and jump to any place or action in Lectra."
 sidebarTitle: "Search"
 ---
 
-Lectra can find a word anywhere in your library: in document titles and folder names, in the text of your PDFs, in text boxes you typed, and in your handwriting and scans. You can also search inside a single document and jump straight to the page.
+Lectra can find a word anywhere in your library: in document titles, in the text of your PDFs and scans, in text boxes you typed, and in your handwriting. The same search box also jumps to folders, sections, settings, and actions. You can also search inside a single document and jump straight to the page.
 
-## Search your whole library
+## Search or jump to anything
 
 <Steps>
   <Step title="Open search">
-    In the library toolbar, tap **Search**. On a narrow window, tap **•••**, then tap **Search**. With a keyboard, press <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>F</kbd> from anywhere in Lectra.
+    At the top of the sidebar, tap **Search or jump to…**. With a keyboard, press <kbd>⌘</kbd> <kbd>K</kbd> from anywhere in Lectra. On a narrow window, the search tab in the tab bar opens the [full search screen](#use-the-full-search-screen) instead.
   </Step>
   <Step title="Type what you're looking for">
-    In **Search documents, folders, actions…**, type a word or phrase. Results appear as you type.
+    In **Search documents, pages and actions**, type a word or phrase. Results appear as you type.
   </Step>
   <Step title="Open a result">
-    Tap a result. If the match is inside a document, the document opens on that page.
+    Use the arrow keys or tap a result. If the match is on a page, the document opens on that page.
   </Step>
 </Steps>
 
-To close search, tap **esc**.
+To close search, tap **Cancel**, or press <kbd>esc</kbd>.
 
-Each result has a tag:
+Results are grouped by what they are:
 
-- **Page Text**: the words appear on a page. The result shows the page number and the words around the match.
-- **Metadata**: the match is in the document's title or folder name.
+| Group | What it shows |
+|---|---|
+| **Documents** | Documents whose titles match. |
+| **In Pages** | Documents with a matching page. Each result shows the page number, and how many more pages match. |
+| **Go To** | Library sections and folders whose names match. |
+| **Actions** | Things you can do, such as **New Notebook**, **Scan Document**, **Import Files**, **Open Terminal**, **Settings**, a sort order, or an appearance. |
+| **Search** | **Search Pages for "your words"** opens the full search screen. |
 
-Before you type, search shows **Recently Opened** documents and quick **Actions**: **New notebook**, **Scan document**, **Import PDF**, and **Open Inbox**. To clear the recent list, tap **Clear**.
+Before you type, search shows **Recent** documents and suggested **Actions**.
 
-### How matching works
+## Use the full search screen
 
-- Lectra finds the exact phrase you type, or every word you type in any order.
-- Capital letters and accents don't matter. "Cafe" finds "Café".
-- Words shorter than two letters are ignored unless they're part of an exact phrase.
+The full search screen lists every match and lets you narrow the results.
+
+<Steps>
+  <Step title="Open it">
+    In search, tap **Search Pages for "your words"**. In the library, you can also press <kbd>⌘</kbd> <kbd>F</kbd>. On a narrow window, tap the search tab in the tab bar.
+  </Step>
+  <Step title="Type in the search field">
+    In **Titles, pages and handwriting**, type a word or phrase.
+  </Step>
+  <Step title="Narrow the results">
+    Tap **All**, **PDFs**, **Notebooks**, **Python**, or **Favorites**.
+  </Step>
+  <Step title="Open a result">
+    Tap a result to open the document at its best matching page, or tap a page under it to open that page.
+  </Step>
+</Steps>
+
+Each result says where the match is: **In the title**, **In the document's text**, **In typed text**, or **In handwriting**. Your recent searches appear under **Recent Searches**. To clear them, tap **Clear**.
+
+If Lectra is still reading some documents, the screen says so, for example **Still reading 3 documents. More results may appear.**
 
 ### What library search looks in
 
 | Content | Searched |
 |---|---|
-| Document titles and folder names | Yes |
+| Document titles | Yes |
 | Text in your PDFs | Yes |
-| Typed text boxes and sticky notes | Yes |
+| Typed text boxes | Yes |
 | Your handwriting | Yes, after Lectra reads it |
-| Scanned pages and photos of pages | Yes, after Lectra reads them |
-| Lecture recording transcripts | No |
+| Scans you make with Lectra | Yes |
+| Lecture recording transcripts | No. To search a transcript, use the recordings panel in the document. To learn more, see [Record lectures](/lectra/record-lectures). |
+
+<Note>
+  Pages that you scan into a document you already have aren't searchable yet. Documents you create with the scanner are.
+</Note>
 
 ## Search inside one document
 
 <Steps>
-  <Step title="Open search">
-    In the editor, tap the search button (**Search This PDF**) in the top bar, or tap **More actions** > **Search This PDF**. With a keyboard, press <kbd>⌘</kbd> <kbd>F</kbd>.
+  <Step title="Open Find">
+    In the editor, tap **Find** (the magnifying glass) in the top bar. On a narrow window, tap **More** (the ellipsis button), then tap **Find**. With a keyboard, press <kbd>⌘</kbd> <kbd>F</kbd>.
   </Step>
   <Step title="Type a word or phrase">
-    In **Search pages**, type what you're looking for. Lectra lists each page with a match, with the words around it.
+    In **Find in document**, type what you're looking for. Lectra lists each page with a match, with the words around it.
   </Step>
   <Step title="Go to a match">
-    Tap a result to jump to that page. Matches in handwriting and scans are highlighted on the page.
+    Tap a result to jump to that page.
   </Step>
 </Steps>
 
-Tap **Done** to close search. You can also start a search from selected PDF text: select the text, then tap **Find in Document**.
+Tap **Close** to close Find.
 
 <Note>
-  Search inside a document looks in the PDF's text, your handwriting, and scanned pages. It doesn't look in typed text boxes. To find typed text, use library search. Search shows up to 40 matching pages.
+  Find looks in the document's text and in typed text boxes. It doesn't look in your handwriting. To find handwriting, use library search.
 </Note>
 
-## How Lectra reads handwriting and scans
+## How Lectra reads your handwriting
 
-Lectra recognizes the words in your handwriting and on scanned pages on your iPad. Nothing is sent anywhere to do this, and it works whether or not Apple Intelligence is on.
+Lectra recognizes the words in your handwriting on your iPad, so library search can find them. Nothing is sent anywhere to do this.
 
-- **Handwriting** is read after the document saves, for example when you go back to the library.
-- **Scans and image-only PDFs** are read after you first open them in the editor.
-- Reading runs while Lectra is open, and pauses while you write. It slows down when your iPad is warm or in Low Power Mode.
+- Reading happens in the background while Lectra is open, and waits while you write.
+- It also waits when your iPad is warm.
 - Words Lectra isn't confident about are left out, so very messy handwriting may not be found.
-
-There's no progress indicator. In grid view, a scan that Lectra hasn't read yet shows a small text icon on its thumbnail.
-
-<Tip>
-  Recognized text also travels with your exports. When you share a document as a PDF, other apps can search your handwriting and scanned pages too.
-</Tip>
 
 ## Search from outside Lectra
 
 ### Spotlight
 
-Your Lectra documents appear in iPad Spotlight search, including the words on their pages. Swipe down on the Home Screen, type a word, and tap a Lectra result to open the document. Documents in **Recently Deleted** don't appear.
+Your Lectra documents appear in iPad Spotlight search, by title and by some of the text on their pages. Swipe down on the Home Screen, type a word, and tap a Lectra result to open the document. Your handwriting stays in Lectra's own search and doesn't appear in Spotlight.
 
 ### Siri and Shortcuts
 
-Say "Search my Lectra library" or "Search my notes in Lectra". In the Shortcuts app, use the **Search Library** action. You can also touch and hold the Lectra app icon and tap **Search Library**.
+Say "Open a document in Lectra", or name the document: "Open Lecture 7 in Lectra". If you turned on study tools in **Settings** > **Intelligence**, you can also say "Ask Lectra about my notes". In the Shortcuts app, look for **Open Document** and the other Lectra actions.
 
 ## Search favorites
 
-In **Favorites**, the **Search favorites and recents** field filters starred and recently opened documents by title.
+In **Favorites**, the **Search favorites and recents** field filters your favorite and recently opened documents by title.
 
 ## Troubleshooting
 
 <AccordionGroup>
   <Accordion title="Search doesn't find my handwriting">
-    Go back to the library so the document saves, then wait a moment with Lectra open. Neat, connected handwriting is recognized best.
+    Leave Lectra open for a moment so it can finish reading, then search again. Neat, connected handwriting is recognized best.
   </Accordion>
-  <Accordion title="Search doesn't find words in a scan">
-    Open the scan in the editor at least once, then leave Lectra open for a moment so it can read the pages.
+  <Accordion title="Search doesn't find words in pages I scanned into a document">
+    Pages you scan into an existing document aren't searchable yet. To make scanned pages searchable, scan them as a new document.
   </Accordion>
-  <Accordion title="Search inside a document doesn't find my typed text">
-    Search inside a document doesn't look in text boxes. Use library search instead.
-  </Accordion>
-  <Accordion title="The search button shows ⌘K, but the shortcut doesn't work">
-    Use <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>F</kbd> to open library search from a keyboard.
+  <Accordion title="Find inside a document doesn't find my handwriting">
+    Find looks only in the document's text and typed text boxes. Use library search instead.
   </Accordion>
 </AccordionGroup>

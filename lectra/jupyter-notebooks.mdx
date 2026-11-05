@@ -1,10 +1,10 @@
 ---
 title: "Use Jupyter notebooks"
-description: "Create, open, and run .ipynb notebooks on your iPad, with code, notes, charts, and data files."
+description: "Create, open, and run .ipynb notebooks on your iPad, with code, notes, charts, tables, and data files."
 sidebarTitle: "Jupyter notebooks"
 ---
 
-Lectra opens and runs Jupyter notebooks (`.ipynb` files), the format many data science and programming courses use for assignments. You can write Python in cells, run them one at a time, see charts below your code, keep notes in Markdown, and share the notebook back as a `.ipynb` file.
+Lectra opens and runs Jupyter notebooks (`.ipynb` files), the format many data science and programming courses use for assignments. You can write Python in cells, run them one at a time, see charts and tables below your code, keep notes in text cells, and export the notebook as a `.ipynb` file.
 
 <Note>
   This page is about Python notebooks. For paper notebooks that you write in with Apple Pencil, see [Create notebooks](/lectra/notebooks).
@@ -12,76 +12,85 @@ Lectra opens and runs Jupyter notebooks (`.ipynb` files), the format many data s
 
 ## Before you begin
 
-The first time you run a cell, your iPad needs an internet connection so Lectra can download Python. After that, notebooks run offline. To learn more, see [Run Python](/lectra/python#the-first-run).
+Python needs a one-time download before a notebook can run. After that, notebooks run offline. To learn more, see [Run Python](/lectra/python#download-python).
 
 ## Create a notebook
 
-<Steps>
-  <Step title="Go to Projects">
-    In your library, tap **Projects**.
-  </Step>
-  <Step title="Create the notebook">
-    Tap **New**, and then tap **Python Notebook**.
-  </Step>
-  <Step title="Name it">
-    The notebook opens with a short Markdown cell and an empty code cell. Tap **Notebook title** at the top to give it a name.
-  </Step>
-</Steps>
+Use any of these:
 
-Your notebooks appear in the **Projects** tab, after your project folders.
+- In the sidebar, under **Work**, tap **Python**, and then tap **New Notebook**. With a hardware keyboard, press <kbd>⌘</kbd> <kbd>Shift</kbd> <kbd>N</kbd>.
+- In your library, tap **New**, and then tap **Python Notebook**.
+
+The notebook opens with a new title. To rename it, tap the title at the top, or tap **More** > **Rename…**.
+
+Your Python notebooks are listed on the **Python** screen, newest first, and in your library with your other documents. To find one, use **Search Python notebooks** on the Python screen.
 
 ## Open an existing notebook
 
 To open a `.ipynb` file, such as one from your course site, use any of these:
 
-- **From the Projects tab**: tap **New**, and then tap **Import Notebook**. Choose the file.
-- **From the Documents tab**: tap **New**, and then tap **Import PDF**, which also accepts `.ipynb` files.
+- **From the Python screen**: tap **Open from Files**, and then choose one or more files.
+- **From your library**: tap **New** > **Import Files**, which also accepts `.ipynb` files.
 - **From another app or the Files app**: share or open the file, and then choose Lectra.
 - **From a project**: tap a `.ipynb` file in a project's file list. Lectra opens it full screen and saves your changes back to that file.
+- **From the terminal**: type `open` followed by the file name, such as `open lab1.ipynb`.
 
-If the file isn't a valid notebook, Lectra says "Could not read that notebook. Make sure it's a valid .ipynb file."
+If Lectra can't read the file, the notebook says **This notebook can't be opened** with the reason.
 
 ## Write and run cells
 
-A notebook is a list of cells. Code cells hold Python. Markdown cells hold notes.
+A notebook is a list of cells. Code cells hold Python. Text cells hold notes and headings written in Markdown. Tap a cell to select it.
 
 ### Add a cell
 
-At the bottom of the notebook, tap one of these. Lectra adds the new cell at the end.
-
-- **Code**: a Python cell.
-- **Markdown**: a text cell for notes and headings.
-- **Data**: brings in a data file. To learn more, see [Load a data file](#load-a-data-file).
+- To add a cell at the end, tap **Code** or **Text** below the last cell.
+- To add a cell after the selected one, tap **Add Cell** in the top bar, and then tap **Code Cell** or **Text Cell**.
+- To add a cell in a specific place, tap **More cell actions** (the three dots) on a cell, and then tap **Insert Code Above**, **Insert Code Below**, or **Insert Text Below**.
 
 ### Run code
 
-- To run one cell, tap **Run** on the cell.
-- To run every cell from top to bottom, tap **Run All** at the top.
+- To run one cell, tap **Run Cell** (the play button) on the cell.
+- To run every cell from top to bottom, tap **Run All** in the top bar.
+- To run part of the notebook, tap **More**, and then tap **Run All Above** or **Run Selected and Below**.
+- To stop a running cell, tap **Interrupt**.
 
-A code cell shows its run number on the left: `[ ]` before it runs, `[*]` while it runs, and a number such as `[3]` after. If you change a cell after you run it, its output shows "Output is from older code — run to refresh."
+A cell shows `[*]` while it runs. After it runs, the cell shows how long it took.
 
-### Use keyboard shortcuts
+If your code calls `input()`, a field appears under the running cell. Type your answer, and then tap **Send**.
 
-With a hardware keyboard:
+### Edit text cells
 
-| Shortcut | What it does |
-|---|---|
-| <kbd>⌘</kbd> <kbd>Return</kbd> | Runs the cell. |
-| <kbd>Shift</kbd> <kbd>Return</kbd> | Runs the cell and moves to the next code cell. Adds a new one if there isn't one. |
-| <kbd>Option</kbd> <kbd>Return</kbd> | Runs the cell and adds a new cell below it. |
-
-### Edit Markdown cells
-
-Tap a Markdown cell, or tap its pencil, to edit it. Tap the pencil again to see it formatted. Markdown cells show headings (`#`, `##`, `###`), bulleted lists, and inline formatting such as bold, italics, and code.
+Double-tap a text cell to edit it, or tap **More cell actions** > **Edit Text**. To see it formatted, press <kbd>Esc</kbd> or select another cell. Text cells show headings, lists, bold, italics, links, and code.
 
 ### Change, move, or delete a cell
 
-On a cell, tap **Cell actions** (the three dots), and then tap one of these:
+On a cell, tap **More cell actions** (the three dots). The menu has these options:
 
-- **Run**
-- **Convert to Markdown** or **Convert to Code**
-- **Move Up** or **Move Down**
-- **Delete Cell**
+- **Code**, **Text**, or **Raw**: changes the cell's type.
+- **Run Cell** and **Run This and Below**.
+- **Duplicate**, **Copy Cell**, **Cut Cell**, and **Paste Cell Below**.
+- **Merge with Cell Below**.
+- **Clear Output**.
+- **Delete Cell**.
+
+To move a cell, tap **Move Up** or **Move Down** on the cell. To undo a change to your cells, tap **More** > **Undo Cell Change**.
+
+### Use keyboard shortcuts
+
+With a hardware keyboard, tap **More** > **Keyboard Shortcuts** to see every shortcut. These are the most common:
+
+| Shortcut | What it does |
+|---|---|
+| <kbd>Shift</kbd> <kbd>Return</kbd> | Runs the cell and selects the next one. |
+| <kbd>⌘</kbd> <kbd>Return</kbd> | Runs the cell. |
+| <kbd>Option</kbd> <kbd>Return</kbd> | Runs the cell and adds a new cell below it. |
+| <kbd>⌘</kbd> <kbd>Shift</kbd> <kbd>Return</kbd> | Runs every cell. |
+| <kbd>Esc</kbd> | Stops typing and selects the cell. Press <kbd>Return</kbd> to start typing again. |
+| <kbd>A</kbd> or <kbd>B</kbd> | With a cell selected, adds a cell above or below. |
+| <kbd>D</kbd> <kbd>D</kbd> | With a cell selected, deletes it. |
+| <kbd>Y</kbd> or <kbd>M</kbd> | With a cell selected, makes it a code cell or a text cell. |
+| <kbd>I</kbd> <kbd>I</kbd> | Interrupts Python. |
+| <kbd>⌘</kbd> <kbd>S</kbd> | Saves the notebook. |
 
 ## See your results
 
@@ -89,68 +98,66 @@ Below each code cell, Lectra shows:
 
 - Text that your code prints.
 - The value of the last line in the cell.
-- Charts from Matplotlib, as images.
-- Errors, in red.
+- Charts from Matplotlib, as images. To copy one, press and hold it, and then tap **Copy Image**.
+- Tables, such as pandas DataFrames.
+- Errors, highlighted in red.
 
-Long output shows only its last 200 lines. Tap **Show full output** to see all of it.
+When a cell has a lot of output, Lectra shortens it. Tap **Show All Output** to see all of it. To copy text output, press and hold it, and then tap **Copy Output**.
 
-<Note>
-  pandas DataFrames show as plain text, not as formatted tables.
-</Note>
+Notebooks that use common Jupyter commands, such as `%matplotlib inline`, `%time`, and `%pip install`, run without changes.
 
-## Load a data file
+## Work with data files
+
+Each notebook in your library has its own folder for data files.
 
 <Steps>
-  <Step title="Tap Data">
-    At the bottom of the notebook, tap **Data**, and then choose a CSV, TSV, or text file.
+  <Step title="Open Notebook Files">
+    In the notebook, tap **More** > **Notebook Files…**.
   </Step>
-  <Step title="Choose the separator">
-    In **Import data**, choose how values are separated: **Comma**, **Tab**, or **Semicolon**.
+  <Step title="Add a file">
+    Tap **Add Files…**, and then choose a file, such as a CSV.
   </Step>
-  <Step title="Choose how to load it">
-    - Tap **Load as DataFrame** to add a cell that reads the file into pandas.
-    - Tap **Just add the file** to make the file available so you can read it with your own code.
+  <Step title="Open it from your code">
+    Open the file by name, such as `pandas.read_csv("data.csv")`.
   </Step>
 </Steps>
 
-<Note>
-  The data file stays available only until you restart Python or close the notebook. After that, load it again.
-</Note>
+Files that your code saves, such as a chart you save with `savefig()`, appear in **Notebook Files** after the cell finishes. From there, you can share or delete them.
 
 ## Install a package
 
-If a cell imports a package that isn't installed, Lectra asks whether to download it. Tap **Install**. To manage packages, tap **More** (the three dots) > **Manage Packages**. To learn which packages are included and which you can add, see [Run Python](/lectra/python#install-more-packages).
+Run `%pip install` followed by the package name in a cell, or tap **More** > **Packages…**. To learn which packages are included and which you can add, see [Run Python](/lectra/python#install-more-packages).
 
-## Save and share
+## Save and export
 
-Lectra saves your notebook automatically when you run cells, change the title, load data, or close it. There's no Save button.
+Lectra saves your notebook automatically as you work. The top bar shows **Edited** while a change is waiting and **Saved** when it's done. To save right away, tap **More** > **Save**, or press <kbd>⌘</kbd> <kbd>S</kbd>.
 
-To share a notebook, for example to submit it, tap **More** > **Share Notebook (.ipynb)**. Lectra names the file after the notebook's title.
+To export a notebook, for example to submit it, tap **More** > **Export…**. Choose **Original** for a `.ipynb` file, or **Lectra Document** for a full copy you can open in Lectra.
 
 ## Restart Python
 
-Tap **More** > **Restart Kernel**. If a cell is running, this stops it. If nothing is running, it clears all variables, so you can start fresh. Your cells and their output stay.
+Tap the Python status in the top bar, and then tap **Restart Python…**. To restart and then run every cell, tap **Restart and Run All…**. Restarting clears the variables in every open notebook. Your cells and their output stay.
 
 To close a notebook, tap **Close**.
 
 ## Limits
 
-- There's no button to clear outputs or to add a cell above another cell.
-- `input()` doesn't ask you for text in a notebook. It returns an empty string.
-- Notebooks show text, images, and errors. Other kinds of output in a notebook you open, such as interactive widgets, aren't shown, but Lectra keeps them in the file.
-- Files that your code writes aren't saved. To learn more, see [Run Python](/lectra/python#work-with-files).
+- Math written in LaTeX shows as plain text, not as formatted equations.
+- Interactive widgets and outputs that need JavaScript show a text version instead. Lectra keeps the original output in the file.
+- Code cells don't offer tab completion.
+- Some steps, such as a long calculation inside a package, can't be interrupted. After a few seconds, Lectra offers **Restart Python** instead.
 
 ## Troubleshooting
 
 <AccordionGroup>
-  <Accordion title="The notebook stays on Starting Python…">
-    Python may still need its one-time download. Connect to the internet, and then run the cell again.
+  <Accordion title="Lectra asks “Download Python?”">
+    Python isn't on your iPad yet. While you're online, tap the **Download** button in the dialog. To learn more, see [Run Python](/lectra/python#download-python).
   </Accordion>
-  <Accordion title="“Could not read that notebook.”">
-    The file isn't a valid `.ipynb` notebook. Download it again from its source, and then import it.
+  <Accordion title="“This notebook can't be opened”">
+    The file isn't a valid `.ipynb` notebook. Download it again from its source, and then open it.
   </Accordion>
-  <Accordion title="A cell has been running for a long time">
-    Tap **More** > **Restart Kernel** to stop it. If a single run takes longer than 3 minutes, Lectra stops waiting and shows "Python stopped responding".
+  <Accordion title="“Python is still busy”">
+    The cell is in a step that can't be interrupted. Tap **Restart Python** to stop it, or tap **Keep Waiting**.
   </Accordion>
   <Accordion title="NameError after reopening a notebook">
     Variables don't last after you close a notebook or restart Python. Tap **Run All** to run every cell again.

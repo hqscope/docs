@@ -6,21 +6,19 @@ sidebarTitle: "Troubleshooting"
 
 This page lists problems you might run into in Lectra, with the message you see and what to do. If your problem isn't here, see [Get help](/resources/get-help).
 
-## Lectra says my marks aren't saved
+## Lectra says some changes couldn't be saved
 
-Lectra saves every stroke as you finish it. If a save can't finish, a red message tells you why. Your marks stay on the page while you fix the problem.
+Lectra saves your work as you go. If a save can't finish, a banner in the editor says **Some changes couldn't be saved**, with the reason. Your changes stay open on the page while you fix the problem.
 
-| Message | What to do |
-|---|---|
-| There's no room left on this device, so your last few marks aren't saved yet. | Free up space on your iPad, for example by deleting apps or videos you don't need. Lectra saves the marks as soon as there's room. |
-| Your notes are waiting to be saved. Unlock your device and they'll be written. | Unlock your iPad. Lectra saves the marks right away. |
-| Lectra couldn't save your last few marks. They're still on the page — try again in a moment. | Wait a moment and keep working. If it happens again, go back to the library and reopen the document. |
+1. If the reason is that your iPad is out of space, free up space, for example by deleting apps or videos you don't need.
+2. Tap **Try Again** in the banner.
+3. If it keeps failing, export a copy of the document to keep your work safe. To learn how, see [Export and share](/lectra/export-and-share).
 
-When saving works again, you see **Your notes are saved again.**
+In the library, a document with unsaved changes shows a warning triangle. Tap it to see what happened.
 
-## Some marks weren't saved
+## Lectra kept changes that weren't saved
 
-If Lectra closed unexpectedly while you were writing, the next time you open that document you may see **Some marks weren't saved**. Tap **Bring them back** to add the missing marks, or **Leave them out** to keep the document as it was last saved. To learn more, see [Version history](/lectra/version-history#get-back-marks-after-lectra-closes-unexpectedly).
+If Lectra closed unexpectedly while you were writing, the next time you open that document you may see **Lectra kept 3 changes from your last session that weren't saved.** Tap **Restore** to add them back, or **Discard** to keep the document as it was last saved. To learn more, see [Version history](/lectra/version-history).
 
 ## Files from Scope don't arrive
 
@@ -29,38 +27,32 @@ If a file you sent from the Scope extension doesn't appear in **Scope Inbox**:
 1. Check that Lectra is signed in. Files from Scope arrive only when you have an account.
 2. Check that Lectra and Scope use the same account.
 3. In Scope, check that **Send to Lectra** is turned on in Settings.
-4. Make sure your iPad is online, then open **Scope Inbox** and tap **Check for New Files**.
+4. Make sure your iPad is online, then open **Scope Inbox** and tap **Check for Documents**.
 
-If a file shows **Couldn't download · Tap to retry**, tap it to try again. To learn more, see [Files from Scope](/lectra/import#files-from-scope) and [Send files from Chrome to your iPad](/chrome/send-to-ipad).
+If the inbox says **You're offline**, documents arrive when you're back online. To learn more, see [Files from Scope](/lectra/import#files-from-scope) and [Send files from Chrome to your iPad](/chrome/send-to-ipad).
 
 ## A document won't open
 
 <AccordionGroup>
-  <Accordion title="The document says Not downloaded and won't open">
-    The document is in your library but not on this iPad. Opening it downloads it, which needs an internet connection and for you to be signed in. Connect to the internet and try again.
+  <Accordion title="The document is in Recently Deleted">
+    A deleted document doesn't open. Tap it, then tap **Restore and Open**.
   </Accordion>
-  <Accordion title="Offline">
-    Lectra couldn't reach your library. The documents on this iPad are safe. Documents that aren't downloaded open once you're connected again.
+  <Accordion title="This document isn't here anymore">
+    The document was deleted on this iPad. Tap **Back to Library**. If you deleted it in the last 30 days, look in **Recently Deleted**.
   </Accordion>
-  <Accordion title="PDF not available">
-    Lectra can't find this document's file on your iPad. If you're signed in and the document was backed up, check your connection and try again. Otherwise, import the file again.
+  <Accordion title="Canvases no longer open in Lectra">
+    Canvases made in an earlier version of Lectra stay in your library, but they don't open. You can still export or delete them.
   </Accordion>
 </AccordionGroup>
 
 ## Backup problems
 
 <AccordionGroup>
-  <Accordion title="A document shows Retry">
-    The document is saved on your iPad, but the backup didn't go through. Lectra tries again on its own. To try now, tap **Retry**. If it keeps failing, check your internet connection.
-  </Accordion>
-  <Accordion title="Lectra storage is full">
-    Your backup storage is full. Your documents are safe on this iPad, and new changes stay here until there's room. Tap **Manage Storage** to see what takes the most space. To learn more, see [Backup storage](/lectra/backups#backup-storage).
-  </Accordion>
-  <Accordion title="A document has no backup status">
-    The document hasn't been backed up. This happens if you aren't signed in, or if the document is larger than 50 MB. To keep a copy somewhere else, export it. To learn how, see [Export and share](/lectra/export-and-share).
+  <Accordion title="A document is waiting to back up">
+    The document is saved on your iPad, but its backup hasn't gone through yet. Lectra waits until you finish writing and tries again on its own. To see why a backup is waiting, go to **Settings** > **Storage & Backup**. To try now, tap **Retry** or **Retry All**. If you're offline, backups resume when you're back online.
   </Accordion>
   <Accordion title="My handwriting isn't editable on my other iPad">
-    Lectra backs up a flat copy of your pages. Your handwriting stays editable only on the iPad where you wrote it. To move a document with editable handwriting, share it as a **Lectra Document**. To learn more, see [Backups](/lectra/backups#open-your-documents-on-another-ipad).
+    Lectra backs up a copy of your pages with your marks drawn in. Your handwriting stays editable only on the iPad where you wrote it. To move a document with editable handwriting, export it as a **Lectra Document**. To learn more, see [Backups](/lectra/backups).
   </Accordion>
 </AccordionGroup>
 
@@ -68,19 +60,13 @@ If a file shows **Couldn't download · Tap to retry**, tap it to try again. To l
 
 <AccordionGroup>
   <Accordion title="You've been signed out">
-    Your session ended. Your documents are still on your iPad. Tap **Sign In** to sign in again and back up your changes.
+    Your session ended. Your documents are safe on your iPad. Sign in again to resume backups. To learn how, see [Install Lectra](/lectra/install#sign-in).
   </Accordion>
-  <Accordion title="Can't reach Lectra right now">
-    Lectra can't connect to your account. Your documents are safe on this iPad, and your changes back up when you're connected. Check your internet connection.
+  <Accordion title="Documents from another account were set aside">
+    You signed in with a different account than the one that owns the documents on this iPad. Lectra moved the earlier documents aside, untouched. Go to **Settings** > **Account** > **Set Aside** to export or delete them, or sign in with the earlier account to get them back. To learn more, see [Switch accounts on one iPad](/lectra/backups#switch-accounts-on-one-ipad).
   </Accordion>
-  <Accordion title="Documents from a different account are set aside">
-    You signed in with a different account than the one that owns the documents on this iPad. Lectra kept the earlier documents untouched. Go to **Settings** > **Cloud & Backup** to export or delete them, or sign in with the earlier account to get them back. To learn more, see [Switch accounts on one iPad](/lectra/backups#switch-accounts-on-one-ipad).
-  </Accordion>
-  <Accordion title="Couldn't switch accounts this time">
-    Nothing on your iPad changed and nothing was lost. Try signing in again. If it keeps happening, contact support.
-  </Accordion>
-  <Accordion title="I can't open Settings">
-    If you aren't signed in, tapping the profile button opens sign-in instead of Settings. To open Settings without signing in, press <kbd>⌘</kbd> <kbd>,</kbd> on a hardware keyboard.
+  <Accordion title="My documents disappeared after I signed out">
+    The documents that belong to your account are hidden while you're signed out. They're still on this iPad. Sign in again to see them.
   </Accordion>
 </AccordionGroup>
 
@@ -88,19 +74,13 @@ If a file shows **Couldn't download · Tap to retry**, tap it to try again. To l
 
 <AccordionGroup>
   <Accordion title="My finger draws instead of scrolling">
-    Use two fingers to scroll, or set **More actions** > **Pencil & Input** > **Draw with Finger** to **Never**. To learn more, see [Use Apple Pencil](/lectra/apple-pencil#draw-with-your-finger).
-  </Accordion>
-  <Accordion title="The touch-and-hold menu doesn't appear">
-    The menu opens only when your finger isn't drawing. Use Apple Pencil once on this iPad, set **Draw with Finger** to **Never**, or tap **Read** in the top bar first.
+    Use two fingers to scroll and turn pages, or turn off **Draw with Finger** in **Settings** > **Editor & Pencil**. To learn more, see [Use Apple Pencil](/lectra/apple-pencil).
   </Accordion>
   <Accordion title="Nothing happens when I write">
-    Check that **Read** isn't turned on in the top bar. If you're using Apple Pencil, make sure it's charged and connected in the iPadOS Settings app.
+    Check that the **Hand** tool isn't selected. If you're using Apple Pencil, make sure it's charged and connected in the iPadOS Settings app.
   </Accordion>
-  <Accordion title="The toolbar disappeared">
-    By default, the toolbar folds into a small circle in a corner while you write. Tap the circle (**Show tools**) to bring it back. To keep it on screen, go to **Settings** > **App** and turn off **Move the toolbar aside while you write**.
-  </Accordion>
-  <Accordion title="The eraser doesn't remove a text box or image">
-    The eraser removes ink only. To delete a text box or image, touch and hold it, then tap **Delete**.
+  <Accordion title="The tools are in my way">
+    Drag the handle at the end of the tools to move them to another edge, or choose an edge in **Settings** > **Editor & Pencil** > **Tool Dock**.
   </Accordion>
 </AccordionGroup>
 
@@ -108,10 +88,10 @@ If a file shows **Couldn't download · Tap to retry**, tap it to try again. To l
 
 <AccordionGroup>
   <Accordion title="A file won't import">
-    Check the message. Lectra can't open password-protected PDFs, damaged files, or file types it doesn't support. To learn more, see [Bring documents into Lectra](/lectra/import#troubleshooting).
+    Check the message. Lectra can't open password-protected PDFs, damaged files, or file types it doesn't support, such as slides and word-processing documents. To learn more, see [Bring documents into Lectra](/lectra/import#troubleshooting).
   </Accordion>
   <Accordion title="My exported PDF has no markup">
-    The **Export** item in the library's **…** menu shares the original file. Open the document and tap **Share** instead, or select documents in the library and tap **Export**. To learn more, see [Export and share](/lectra/export-and-share).
+    You exported the **Original** file. Export again and choose **Annotated PDF**. To learn more, see [Export and share](/lectra/export-and-share).
   </Accordion>
   <Accordion title="Links in my PDF don't work">
     Lectra doesn't open links inside PDFs. Open the PDF in another app to follow its links.
@@ -125,19 +105,13 @@ If a file shows **Couldn't download · Tap to retry**, tap it to try again. To l
 
 <AccordionGroup>
   <Accordion title="I can't find Recently Deleted">
-    **Recently Deleted** is in the **•••** menu (**More library options**), which appears when the library window is narrow. If you don't see **•••**, open another app next to Lectra in Split View, then look again. To learn more, see [Restore a deleted document](/lectra/library#restore-a-deleted-document).
-  </Accordion>
-  <Accordion title="I can't rename a document from the library">
-    Open the document, tap its title at the top of the editor, then tap **Rename**.
-  </Accordion>
-  <Accordion title="Remove Download says the document is staying put">
-    Lectra doesn't remove a download when that could lose work, for example when your handwriting on it exists only on this iPad, or when it has changes that haven't backed up yet.
+    **Recently Deleted** is at the bottom of the sidebar. On a narrow window, tap **More** (the ellipsis button) in the library, then tap **Recently Deleted**. To learn more, see [Restore a deleted document](/lectra/library#restore-a-deleted-document).
   </Accordion>
   <Accordion title="Search doesn't find my handwriting or a scan">
-    Lectra reads handwriting after a save, and scans after you first open them. Go back to the library, wait a moment with Lectra open, and search again. To learn more, see [Search](/lectra/search#how-lectra-reads-handwriting-and-scans).
+    Lectra reads handwriting in the background while it's open. Wait a moment with Lectra open, then search again. Pages scanned into an existing document aren't searchable yet. To learn more, see [Search](/lectra/search#how-lectra-reads-your-handwriting).
   </Accordion>
 </AccordionGroup>
 
 ## Still need help
 
-Contact the Scope team. Include your iPad model, your iPadOS version, your Lectra version, and what you were doing when the problem happened. To find your Lectra version, open the iPadOS **Settings** app and go to **General** > **iPad Storage** > **Lectra**. To learn how to reach us, see [Get help](/resources/get-help).
+Contact the Scope team. Include your iPad model, your iPadOS version, your Lectra version, and what you were doing when the problem happened. To find your Lectra version, go to **Settings** > **About** in Lectra. To learn how to reach us, see [Get help](/resources/get-help).

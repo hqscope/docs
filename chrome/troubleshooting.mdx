@@ -31,8 +31,15 @@ Before you start, two quick fixes solve a lot:
 ## Courses and search
 
 <AccordionGroup>
-  <Accordion title="The popup says No courses yet or Nothing here yet">
-    Scope hasn't found your courses. Click **Open Canvas** (or **Find My Courses** in the search bar), sign in to your school if asked, and stay on a course page until the bottom of the popup shows a number of items. See [Connect your courses](/chrome/connect-your-courses).
+  <Accordion title="The course list says No courses yet">
+    Scope hasn't found your courses. Open your Canvas or Brightspace site in a tab, sign in to your school if asked, and stay on a course page until the bottom of the popup shows a number of items. Then click **Reload courses**. See [Connect your courses](/chrome/connect-your-courses).
+  </Accordion>
+  <Accordion title="A course is missing from the course list">
+    - The list starts with this term's courses. Click **View all courses** to see the rest. A course appears under this term only when its name or its term in Canvas names the season and year, such as Fall 2026.
+    - If the course is new, open it in Canvas, choose **Refresh sync** from the **More actions** menu, then click **Reload courses**.
+  </Accordion>
+  <Accordion title="I picked the wrong course">
+    Click **← Back** at the top left, or press <kbd>⌘</kbd>+<kbd>Z</kbd> or <kbd>Ctrl</kbd>+<kbd>Z</kbd> while the search box is empty. The course list opens again with nothing picked.
   </Accordion>
   <Accordion title="A course or a new file is missing">
     Open a course tab, click the Scope icon, click **More actions**, and choose **Refresh sync**. Scope only checks for new material while a course tab is open. Big courses take a few minutes, because Scope reads the text of pages and PDFs after it finds their titles.
@@ -44,7 +51,7 @@ Before you start, two quick fixes solve a lot:
   </Accordion>
   <Accordion title="Search finds nothing">
     - Try fewer or different words. Scope understands abbreviations like `hw4` and small typos.
-    - If you limited search to one course, clear the course pill above the list (**Show all courses**).
+    - Search looks only in the courses you picked. If the item is in another course, click **← Back** and pick that course too.
     - Make sure Scope has found your courses: the bottom-right corner of the popup should show a number of items.
     - If you changed **Custom ranking**, open **Settings** > **Search & AI** > **Advanced** and click **Reset to defaults**.
   </Accordion>
@@ -60,7 +67,7 @@ Before you start, two quick fixes solve a lot:
 
 <AccordionGroup>
   <Accordion title="There's no Ask Scope row">
-    Ask Scope runs in the search bar on course pages, not in the toolbar popup. The row appears when what you type reads like a question. Add a question mark to the end.
+    Ask Scope runs in the search bar on course pages, not in the toolbar popup. Pick your courses first. The row appears when what you type reads like a question. Add a question mark to the end.
   </Accordion>
   <Accordion title="Sign in to Scope to do that.">
     Ask Scope and practice exams need a Scope account. See [Sign in to Scope](/chrome/sign-in).
@@ -112,10 +119,13 @@ Before you start, two quick fixes solve a lot:
     - Check the footer of the Scope popup. **Lectra not connected** means Scope can't reach Lectra right now. Try again in a moment.
   </Accordion>
   <Accordion title="Select from Lectra doesn't appear on an assignment">
-    It appears only while **Send to Lectra** is on and you're signed in, on Canvas assignments that accept file uploads and in Gradescope's submission window. If you use the Lectra Receiver extension, Scope hides its own button.
+    It appears only while **Send to Lectra** is on and you're signed in, on Canvas assignments that accept file uploads, in Gradescope's submission window, and in Pensive's **Upload PDF** window. If you use the Lectra Receiver extension, Scope hides its own button.
+  </Accordion>
+  <Accordion title="The document I want isn't in the Select from Lectra list">
+    The list shows documents your iPad has synced. Open Lectra on your iPad so it can sync, then open **Select from Lectra** again. If you searched and see **No matching documents.**, clear the search box or try other words.
   </Accordion>
   <Accordion title="Couldn't find where to put the file">
-    Close Gradescope's submit window, open it again, then try again.
+    Close Gradescope's submit window or Pensive's upload window, open it again, then try again.
   </Accordion>
   <Accordion title="Import course to Lectra or Download course to computer is missing">
     These appear in **More actions** only when you're on a Canvas course's **Files** page. **Import course to Lectra** also needs **Send to Lectra** on.

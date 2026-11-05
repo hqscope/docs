@@ -1,10 +1,14 @@
 ---
 title: "Use Remote Desktop"
-description: "Open your Mac's screen on your iPad, control it with touch and a keyboard, send it files, and let an assistant carry out tasks on it."
+description: "Open your Mac's screen in Lectra, control it with touch and a keyboard, send it files, and copy text between the two."
 sidebarTitle: "Remote Desktop"
 ---
 
-Remote Desktop puts your Mac's screen on your iPad. You can click, type, and scroll on your Mac from wherever you are, send photos and files to it, and copy text between the two. You can also give a task to an assistant, such as "open Safari and go to my course site", and approve each step it takes.
+Remote Desktop puts your Mac's screen in Lectra on your iPad. You can click, type, and scroll on your Mac from wherever you are, send files to it, and copy text between the two. In Lectra, Remote Desktop is the **Mac** section.
+
+<Note>
+  Lectra 11 doesn't include the assistant that could carry out tasks on your Mac in Lectra 10. You don't need to add a key in **Settings** > **Agent** to use Remote Desktop.
+</Note>
 
 ## Before you begin
 
@@ -13,56 +17,60 @@ Remote Desktop puts your Mac's screen on your iPad. You can click, type, and scr
 - **One account on both**: Lectra for Mac signs in with Google only. If you signed in to Lectra on your iPad with Apple, the Mac app can't reach that account yet.
 - **A network connection** on both devices.
 
-Remote Desktop is free. The optional assistant uses your own Anthropic API key, as described in [Set up the assistant](#set-up-the-assistant).
+Remote Desktop is free.
+
+<Info>
+  In Lectra on your iPad, the Mac app is called Lectra for Mac, and the setup steps refer to it as Lectra. On your Mac, the app you download appears as **Lectra Receiver**, both in the menu bar and in **System Settings**.
+</Info>
 
 ## Open Remote Desktop
 
-In your library's sidebar, tap **Remote Desktop**. If your screen is too narrow to show the sidebar, open **Settings** > **Account**, and then tap **Remote Desktop**.
+In the sidebar, under **Devices**, tap **Mac**. In a narrow window, tap the **Work** tab, and then tap **Mac**.
 
-The screen lists the Macs you've set up. Each one shows **Online**, **Last seen** with how long ago, or **Offline**.
+Each Mac on your account has a card with its name and a status, such as **Available**, **Asleep**, or **Offline**. When a Mac isn't online, the card says when it was last seen. To check for Macs again, tap **Check for Macs**, or press <kbd>⌘</kbd> <kbd>R</kbd> on a hardware keyboard.
 
 ## Set up your first Mac
 
-If you haven't set up a Mac yet, Remote Desktop shows **Set up your Mac**. Lectra walks you through six steps.
+If you haven't set up a Mac yet, the **Mac** section shows **Set up your Mac**.
 
 <Steps>
   <Step title="Start the guide">
-    Tap **Set up my Mac**.
+    Tap **Set up my Mac**. The **Set Up Your Mac** guide opens. If you aren't signed in on your iPad, tap **Sign In on This Device** first.
   </Step>
-  <Step title="Get Lectra Receiver">
-    On the Mac you want to reach, open `canvascope.org/receiver`. Tap **Copy link** to copy the address, or **Open** to open it here. The page is the Lectra for Mac download.
-  </Step>
-  <Step title="Install it">
-    On the Mac, open the file you downloaded, drag **Lectra Receiver** into your **Applications** folder, and then open it. If macOS asks whether you're sure you want to open it, click **Open**. The app has no window or Dock icon. Look for its icon in the menu bar.
+  <Step title="Get the Mac app">
+    Under **Get Lectra for Mac**, tap **Open Download Page**, or tap **Send Link to Your Mac** to send yourself the link. On your Mac, download the app and install it. For the full steps, see [Install Lectra for Mac](/lectra/mac#install-lectra-for-mac).
   </Step>
   <Step title="Sign in on your Mac">
     Click the Lectra Receiver icon in the menu bar, and then click **Sign In**. Use the same account you use on your iPad. The guide shows which account you're signed in with on the iPad.
   </Step>
-  <Step title="Allow screen and control">
-    In the menu, click **Grant** next to **Screen Recording** and **Accessibility**, and turn on Lectra Receiver when System Settings opens. If the Mac still says **Action needed**, click **Enabled it? Quit & Reopen to finish**.
-  </Step>
   <Step title="Turn on sharing">
-    Make sure **Share this Mac** is on. The dot turns green and reads **Ready**.
+    In the Lectra Receiver menu, make sure **Share this Mac** is on.
   </Step>
-  <Step title="Check for your Mac">
-    On your iPad, tap **Check for my Mac**. Your Mac appears in the list within a few seconds.
+  <Step title="Allow screen and control access">
+    In the menu, click **Grant** next to **Screen Recording** and **Accessibility**, and turn on **Lectra Receiver** when System Settings opens. If the Mac still says **Action needed**, click **Enabled it? Quit & Reopen to finish**. When setup is complete, the menu shows **Ready**.
+  </Step>
+  <Step title="Open your Mac">
+    While the guide is open, it shows **Watching for your Mac**. When your Mac appears, tap **Connect**.
   </Step>
 </Steps>
 
-There's no code to enter. Your Mac trusts any iPad signed in to your account. To add another Mac later, tap **Set up another Mac**.
+There's no code to enter. Your Mac trusts any iPad signed in to your account. To add another Mac later, tap **Set Up Another Mac** below your Macs.
 
 ## Connect to your Mac
 
 <Steps>
   <Step title="Choose your Mac">
-    In **Remote Desktop**, find your Mac, and then tap **Connect**.
+    In the **Mac** section, find your Mac, and then tap **Connect**.
+  </Step>
+  <Step title="Confirm it's you">
+    If **Unlock with Face ID** is on in **Settings** > **Mac**, Lectra asks for Face ID before it opens the Mac. On an iPad with Touch ID, the setting is **Unlock with Touch ID**.
   </Step>
   <Step title="Wait for the screen">
-    The bar at the top shows your Mac's name and **Connecting**, then **Live** when the screen appears.
+    Lectra shows **Connecting to** followed by your Mac's name, and the steps it's on. Your Mac's screen appears when the connection is ready. To stop, tap **Cancel**.
   </Step>
 </Steps>
 
-If your Mac is asleep, Lectra wakes it first and shows **Waking**. You can also tap **Wake** on a Mac that isn't online. Your iPad can wake a Mac on the same Wi-Fi, or from anywhere if you allowed notifications for the Mac app. To learn how to set this up, see [Wake your Mac from your iPad](/lectra/mac#wake-your-mac-from-your-ipad).
+If your Mac is asleep or offline, its card offers **Wake** and **Connect Anyway**. Tap **Wake**, and Lectra shows **Waking** until the Mac answers. Your iPad can wake a Mac on the same Wi-Fi, or from anywhere if you allowed notifications for the Mac app. To learn how to set this up, see [Wake your Mac from your iPad](/lectra/mac#wake-your-mac-from-your-ipad).
 
 <Note>
   Remote Desktop connects most reliably when your iPad and Mac are on the same network. Away from that network, it connects over the internet on many networks, but some networks, such as school, workplace, or cellular networks, can block the connection.
@@ -70,146 +78,95 @@ If your Mac is asleep, Lectra wakes it first and shows **Waking**. You can also 
 
 ## Control your Mac
 
-### Touch and Apple Pencil
+The control bar floats at the bottom of the screen. On a narrow screen, some controls move into **More** (•••).
 
-| To | Do this |
+### Choose how touch works
+
+Tap **Touch** in the control bar, and then choose a mode. To set the mode Lectra starts with, go to **Settings** > **Mac** > **Touch**.
+
+| Mode | How it works |
 |---|---|
-| Click | Tap. |
-| Double-click | Double-tap. |
-| Right-click | Tap with two fingers. |
-| Move the pointer | Drag one finger. |
-| Scroll | Drag two fingers. |
-| Click and drag | Press and hold, and then drag. |
+| **Trackpad** (the default) | The screen works like a laptop trackpad. Drag to move the pointer, and tap to click. Tap with two fingers to right-click, and drag two fingers to scroll. To drag, touch and hold, and then drag. |
+| **Touch** | Tap where you want to click. Drag to drag, touch and hold to right-click, and scroll with two fingers. |
+| **Laptop** | Your Mac's screen sits above a trackpad and a row of Mac keys. Tap the screen to click there, or use the trackpad as you would on a Mac. |
 
-Apple Pencil works the same way as your finger. You can't pinch to zoom.
+In every mode, pinch to zoom in on your Mac's screen. To zoom back out, tap **Fit the Whole Screen**. A trackpad, mouse, or keyboard connected to your iPad also works on the Mac.
 
-Tap **Mouse mode** in the control bar to switch between two ways of moving the pointer:
-
-- **Trackpad** (the default): drag anywhere to move the pointer, like a laptop trackpad.
-- **Direct**: the pointer jumps to wherever you touch.
-
-A trackpad or mouse connected to your iPad also moves, clicks, and scrolls on the Mac.
-
-### Keyboard
+### Type on your Mac
 
 - **Hardware keyboard**: your typing and most shortcuts, such as <kbd>⌘</kbd> <kbd>C</kbd>, go to your Mac.
-- **On-screen keyboard**: tap **Remote keyboard** in the control bar to show or hide it.
-- **Modifier keys**: tap **⇧**, **⌃**, **⌥**, or **⌘** in the control bar to hold that key for your next key or click. Tap it again to release it.
+- **On-screen keyboard**: tap **Show Keyboard** in the control bar. A row above the keyboard adds keys the on-screen keyboard lacks: **esc**, **tab**, **⌃**, **⌥**, **⌘**, and the arrow keys. **⌃**, **⌥**, and **⌘** stay down for your next key.
+
+With a hardware keyboard, shortcuts that use <kbd>Control</kbd> <kbd>Option</kbd> <kbd>⌘</kbd> control the session instead of going to the Mac:
+
+| Shortcut | What it does |
+|---|---|
+| <kbd>Control</kbd> <kbd>Option</kbd> <kbd>⌘</kbd> <kbd>W</kbd> | End the session. |
+| <kbd>Control</kbd> <kbd>Option</kbd> <kbd>⌘</kbd> <kbd>T</kbd> | Switch to the next touch mode. |
+| <kbd>Control</kbd> <kbd>Option</kbd> <kbd>⌘</kbd> <kbd>0</kbd> | Fit the whole screen. |
+| <kbd>Control</kbd> <kbd>Option</kbd> <kbd>⌘</kbd> <kbd>K</kbd> | Show or hide the on-screen keyboard. |
+| <kbd>Control</kbd> <kbd>Option</kbd> <kbd>⌘</kbd> <kbd>→</kbd> | Show the next display. |
+| <kbd>Control</kbd> <kbd>Option</kbd> <kbd>⌘</kbd> and a number from 1 to 9 | Show that display. |
 
 ### More than one display
 
-If your Mac has more than one display, tap **Switch display** in the control bar to see the next one. With a hardware keyboard, press <kbd>Control</kbd> <kbd>Option</kbd> <kbd>←</kbd> or <kbd>→</kbd>. You see one display at a time.
+If your Mac has more than one display, tap **Next Display** in the control bar to see the next one. To choose a display, touch and hold **Next Display**. You see one display at a time.
 
 ## Send files to your Mac
 
 <Steps>
-  <Step title="Tap Send files">
-    In the control bar, tap **Send files**. On a narrow screen, it's under **More**.
+  <Step title="Open Send Files">
+    In the control bar, tap **Send Files**. On a narrow screen, it's under **More** (•••).
   </Step>
-  <Step title="Choose what to send">
-    In **Send to your Mac**, tap **Photos**, **Camera**, or **Files**, and then pick one item. **Camera** takes a new photo and sends it.
+  <Step title="Choose files">
+    Tap **Choose Files…**, and then pick one or more files. You can also drag files onto your Mac's screen in Lectra.
   </Step>
-  <Step title="Wait for it to finish">
-    Lectra shows "Sending" and then "Sent" followed by the file name.
+  <Step title="Wait for them to finish">
+    Each file shows its progress, and then **Saved on** followed by your Mac's name. To clear the list, tap **Clear Finished**.
   </Step>
 </Steps>
 
-On your Mac, the file goes to the **Lectra** folder in **Downloads**. You can change the folder in the Mac app's settings. If a file with the same name is already there, the new one gets a number added to its name.
+On your Mac, files go to the **Lectra** folder in **Downloads**. You can change the folder in the Mac app's settings. If a file with the same name is already there, the new one gets a number added to its name. A file can be up to 4 GB.
 
 <Note>
-  Keep Lectra open until the file finishes sending. Leaving Lectra or disconnecting cancels a file that's still sending. You can send one item at a time.
+  Keep Lectra open until the files finish sending. If you leave Lectra, the session ends, and a file that's still sending doesn't arrive. To send a Lectra document with your markup, export it to the Files app first. To learn how, see [Export and share](/lectra/export-and-share).
 </Note>
 
 ## Copy and paste between iPad and Mac
 
-- **From your Mac to your iPad**: copy text on the Mac during a session. It's on your iPad's clipboard right away.
-- **From your iPad to your Mac**: copy text on your iPad, and then tap **Send clipboard** in the control bar. Then paste on the Mac.
+Tap **Clipboard** in the control bar. On a narrow screen, it's under **More** (•••).
 
-Only text is shared, not images or files.
+- **From your Mac to your iPad**: with **Share Clipboard** on, text you copy on the Mac is ready to paste on your iPad.
+- **From your iPad to your Mac**: copy text on your iPad, open **Clipboard**, and then tap **Paste** under **Paste to** followed by your Mac's name. Then paste on the Mac.
+- **Copy again**: tap **Copy Again from** followed by your Mac's name to bring over what's on the Mac's clipboard now.
 
-## Lock and end a session
+Only text is shared, not images or files. Lectra reads your iPad's clipboard only when you tap **Paste**. To turn off sharing from the Mac for every session, turn off **Shared Clipboard** in **Settings** > **Mac**.
 
-- **Automatic lock**: after 5 minutes without input, Lectra locks the session and shows **Session locked**. Tap **Unlock**, and then use Face ID or your passcode to continue.
-- **End the session**: tap **Disconnect** in the control bar, and then tap **Disconnect** to confirm. You can also tap **End session** (the × at the top right), which ends it right away.
-- **Leave Lectra**: the screen stops while you're away and reconnects when you come back.
+## End a session
+
+- **End the session**: tap **End Session** (the × at the left of the control bar).
+- **Leave Lectra**: Lectra disconnects while it's in the background, so your Mac's screen isn't sent when you're not looking. When you come back, reconnect to pick up where you left off.
+- **See the connection**: tap your Mac's name in the control bar, or choose **Connection Details** in **More** (•••), to see the response time, frame rate, and how you're connected.
 
 <Note>
-  You can't record a lecture or play a recording while you're connected to your Mac.
+  - The current Mac app doesn't tell Lectra when your Mac's screen locks, so your taps and typing can reach the lock screen. Unlock the Mac at the Mac itself.
+  - You can't open your Mac while Lectra is recording a lecture. Stop the recording first.
 </Note>
 
-## Use the assistant
+## Change Remote Desktop settings
 
-The assistant carries out a task on your Mac for you. You describe it in plain words, and the assistant looks at your Mac's screen and works through the steps: clicking, typing, pressing keys, opening apps and websites, and searching the web. By default, it asks you before every click, keystroke, or app it opens.
+Go to **Settings** > **Mac**.
 
-### Set up the assistant
+- **Touch**: the touch mode each session starts in.
+- **Shared Clipboard**: whether text you copy on the Mac comes to your iPad during a session.
+- **Your Macs**: rename a Mac or show a hidden one. Names and hidden Macs apply to this iPad only.
+- **Unlock with Face ID** (or **Unlock with Touch ID**): asks for Face ID or Touch ID before Lectra opens a Mac.
 
-The assistant needs two things:
+To rename or hide a Mac from the **Mac** section, tap **More** (•••) on its card, and then tap **Rename…** or **Hide on This Device**.
 
-- You're signed in to Lectra.
-- You've saved your own Anthropic API key in Lectra. To get a key, create one in your Anthropic account.
-
-To save your key, use the terminal:
-
-<Steps>
-  <Step title="Open a terminal">
-    In your library, tap **Projects** > **New** > **Terminal**.
-  </Step>
-  <Step title="Start the sign-in">
-    Type `lectra`, and then press Return. A box titled **Lectra Agent** appears and says that no key was found. Type `/login`, and then press Return.
-  </Step>
-  <Step title="Paste your key">
-    At "Paste your Claude API key", paste your key, and then press Return. The key shows on screen while you paste it. Lectra confirms that it saved the key.
-  </Step>
-  <Step title="Leave the terminal">
-    Type `/quit`, press Return, and then close the terminal.
-  </Step>
-</Steps>
-
-Lectra stores the key only on this iPad, for your account. To remove it, follow the same steps and type `/logout` instead of `/login`.
-
-### Give the assistant a task
-
-<Steps>
-  <Step title="Open the assistant">
-    During a session, tap **Control Mac with an assistant** (the wand button at the bottom right). The **Control Mac** panel opens.
-  </Step>
-  <Step title="Describe the task">
-    In **Command…**, type what you want, such as "open Safari and go to bcourses.berkeley.edu". You can also tap the microphone to dictate.
-  </Step>
-  <Step title="Approve each step">
-    Before each action, the panel shows what the assistant wants to do, such as **Click** or **Type**, with details. Tap **Approve** to let it continue, or **Decline** to stop that action.
-  </Step>
-  <Step title="Stop at any time">
-    Tap **Stop** to end the task.
-  </Step>
-</Steps>
-
-The assistant doesn't ask before it looks at the screen, moves the pointer, scrolls, waits, or switches displays. It can't ask you questions in the middle of a task. If it stops, send the command again or try different wording.
-
-### Let the assistant run without asking
-
-Turn on **Auto-run** in the panel to approve every action automatically, including one that's waiting. Auto-run stays on for later sessions until you quit and reopen Lectra.
-
-<Warning>
-  With Auto-run on, the assistant can click, type, save, quit apps, and delete without checking with you. Turn it on only for tasks you'd be comfortable letting it finish on its own.
-</Warning>
-
-### When the assistant pauses
-
-The assistant pauses and asks before going further when a task runs long. The panel shows why, such as **Paused — cost check**, **Paused — step limit**, or **Paused — time limit**. Tap **Continue** to keep going, or **Stop** to end the task. It also pauses if you leave Lectra, and shows **Paused while you were away**.
-
-### Assistant privacy and cost
-
-- The assistant sends screenshots of your Mac's screen and your commands to Anthropic, using your API key, so it can decide what to do next.
-- Anthropic bills the assistant's use to your Anthropic account. Lectra doesn't charge for it.
-- Dictating a command happens on your iPad.
-
-### Assistant limits
-
-- Lectra for Mac doesn't yet tell your iPad when the Mac is locked. If your Mac locks during a task, the assistant's clicks and typing can reach the lock screen. Keep your Mac unlocked while the assistant works.
-- With the current Lectra for Mac, the assistant opens websites, apps, and searches by typing into Spotlight, which takes a little longer.
-- The assistant can't read the text on your Mac's screen back to you with the current Lectra for Mac.
-- If you changed the approval mode with `/mode` in the terminal's `lectra` session, that setting also applies to the assistant. In some modes, it doesn't ask before single clicks or typing.
+<Note>
+  Some controls in **Settings** > **Mac**, such as **Sound from Your Mac**, **Paired Macs**, **Direct Wi-Fi**, and **Remote Access Addresses**, need a newer version of the Mac app than the one you can download today. With the current Mac app, they have no effect.
+</Note>
 
 ## Troubleshooting
 
@@ -218,22 +175,25 @@ The assistant pauses and asks before going further when a task runs long. The pa
     Lectra couldn't reach your account. Check that you're signed in to Lectra and that your iPad is online, and then tap **Try Again**.
   </Accordion>
   <Accordion title="My Mac doesn't appear in the list">
-    On the Mac, click the Lectra Receiver icon in the menu bar. Check that it says **Ready**, that **Share this Mac** is on, and that it's signed in to the same account as your iPad. Then tap **Refresh Macs** on your iPad.
+    On the Mac, click the Lectra Receiver icon in the menu bar. Check that it says **Ready**, that **Share this Mac** is on, and that it's signed in to the same account as your iPad. Then tap **Check for Macs** on your iPad. If you hid the Mac, show it again in **Settings** > **Mac**.
   </Accordion>
-  <Accordion title="“Couldn’t reach” my Mac">
-    Make sure Lectra Receiver is open and sharing on your Mac. If the Mac is asleep, tap **Wake**. If you're away from the Mac's network, try a different network.
+  <Accordion title="“Your Mac didn't answer”">
+    The Mac may be asleep, offline, or in another session. Tap **Wake**, or check that Lectra Receiver is open on the Mac with **Share this Mac** on.
   </Accordion>
-  <Accordion title="“Join this Mac's Wi-Fi to wake it”">
-    Your iPad can wake this Mac only on the same Wi-Fi. To wake it from anywhere, open Lectra Receiver on the Mac once while it's awake, and allow its notifications.
+  <Accordion title="“Couldn't connect to your Mac”">
+    The networks between your iPad and your Mac didn't let a connection through. Try again, or join the Mac's Wi-Fi.
+  </Accordion>
+  <Accordion title="“Your Mac needs Screen Recording” or “Your Mac needs Accessibility”">
+    On the Mac, open **System Settings** > **Privacy & Security**, open **Screen & System Audio Recording** or **Accessibility**, and turn on **Lectra Receiver**. To learn more, see [Lectra for Mac](/lectra/mac#why-the-app-needs-these-permissions).
+  </Accordion>
+  <Accordion title="“Update Lectra for Mac”">
+    The Mac app is too old to open from your iPad. On the Mac, click the Lectra Receiver icon in the menu bar, click **Check for Updates…**, and then try again.
+  </Accordion>
+  <Accordion title="“Another device is using this Mac”">
+    Only one device can use a Mac at a time. End the session on the other device, and then try again.
   </Accordion>
   <Accordion title="The Mac didn't wake up">
-    A Mac that has been asleep for a long time, or a laptop on battery with the lid closed, has to be woken by hand. Keep the Mac plugged in and turn on **Stay ready for your iPad** in the Mac app's settings.
-  </Accordion>
-  <Accordion title="The assistant says to add a key in Settings › Assistant">
-    Lectra doesn't have that screen. Save your key in the terminal, as described in [Set up the assistant](#set-up-the-assistant).
-  </Accordion>
-  <Accordion title="I don't see the assistant button">
-    The button appears only when you're signed in and the session isn't locked. If the session says **Session locked**, unlock it first.
+    A Mac that's shut down or hibernating can't be woken from your iPad. A laptop on battery with the lid closed has to be woken by hand. Keep the Mac plugged in and turn on **Stay ready for your iPad** in the Mac app's settings.
   </Accordion>
 </AccordionGroup>
 
