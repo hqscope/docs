@@ -1,34 +1,42 @@
 ---
 title: "Organize your library"
-description: "Browse, sort, favorite, and file your documents into folders, open two at once, and get back anything you delete."
+description: "Sort, favorite, and file your documents, keep two tools side by side, make folders available offline, and get back anything you delete."
 sidebarTitle: "Library"
 ---
 
-The library is where every document, notebook, and scan you keep in Lectra lives. You can sort and filter it, file documents into folders, add the ones you use most to Favorites, and open two documents side by side. Everything in the library is stored on your iPad, so it works without an internet connection.
+The library is where every document, notebook, and scan you keep in Lectra lives. It's stored on your iPad, so it works without an internet connection.
 
 ## Find your way around
 
-On a full-width iPad, the library has a sidebar on the left and your documents on the right.
+On a full-width iPad, Lectra has a sidebar on the left.
 
 | Sidebar item | What it shows |
 |---|---|
 | **Search or jump to…** | Searches your documents and opens places and actions. To learn more, see [Search your library](/lectra/search). |
-| **Library** | Your whole library: recent documents, folders, documents, notebooks, and scans. |
+| **Home** | The document you were last in, your saved workspaces, your recent work, and buttons to start a note, scan, import, or project. |
+| **Notes** | Your whole library: folders, documents, notebooks, and scans. Your folders are also listed under it. |
+| **Code** | Your code projects. To learn more, see [Code editor](/lectra/code-editor). |
+| **Terminal** | A shell on your iPad. To learn more, see [Terminal](/lectra/terminal). |
+| **Mac** | Your Mac, if you set one up. To learn more, see [Remote Desktop](/lectra/remote-desktop). |
 | **Scope Inbox** | Documents you sent to your iPad from Scope. A number shows how many are new. To learn more, see [Files from Scope](/lectra/import#files-from-scope). |
 | **Favorites** | Documents you added to Favorites, plus the ones you opened recently. |
-| **Projects**, **Python**, and **Terminal** | Under **Work**: code projects, Python notebooks, and the terminal. To learn more, see [Python](/lectra/python), [Terminal](/lectra/terminal), and [Code editor](/lectra/code-editor). |
-| **Mac** | Under **Devices**: your Mac, if you set one up. To learn more, see [Remote Desktop](/lectra/remote-desktop). |
+| **Notebooks** | Your handwritten notebooks. |
+| **Python** | Your Python notebooks. To learn more, see [Python](/lectra/python). |
 | **Recently Deleted** | Documents you deleted in the last 30 days. |
 
 At the bottom of the sidebar, tap your name, or **Not signed in**, to open **Settings**.
 
-When Lectra has less room, for example in Split View or Slide Over, the sidebar becomes a tab bar at the bottom with **Library**, **Scope Inbox**, **Favorites**, **Work**, and search. To reach **Recents**, **Notebooks**, a folder, or **Recently Deleted** from there, tap **Library Sections** (the three-line button) at the top left.
+When Lectra has less room, for example in Split View or on iPhone, the sidebar becomes a tab bar at the bottom with **Home**, **Notes**, **Code**, **Terminal**, and **Mac**. From there:
 
-At the top of **Library**, a **Recents** row shows the documents you opened last. Tap **See All** to see the full list.
+- **Search**, **Scope Inbox**, and **Settings** are buttons at the top of **Home**.
+- **Recents**, **Favorites**, **Notebooks**, your folders, and **Recently Deleted** are in **Notes**, under **Library Sections** at the top left.
+- **Python Notebooks** is in **Code**.
+
+At the top of **Notes**, a **Recents** row shows the documents you opened last. Tap **See All** to see the full list.
 
 ### The library toolbar
 
-The toolbar at the top of the library has these controls:
+The toolbar at the top of **Notes** has these controls:
 
 - **New**: creates a notebook, Polya Notebook, scan, Python notebook, or code project, or imports files. To learn more, see [Create notebooks](/lectra/notebooks).
 - **Import**: opens the file picker. To learn more, see [Bring documents into Lectra](/lectra/import).
@@ -53,7 +61,7 @@ The toolbar at the top of the library has these controls:
   </Step>
 </Steps>
 
-To see on each document whether it's only on this iPad or backed up, turn on **Show Where Documents Are Kept** in the same menu. To learn what the marks mean, see [Backups](/lectra/backups).
+To see on each document whether it's only on this iPad or backed up, turn on **Show Backup Status** in the same menu. To learn what the marks mean, see [Backups](/lectra/backups).
 
 ## Open documents
 
@@ -61,24 +69,32 @@ Tap a document to open it. Lectra opens it on the page where you left off.
 
 To switch to another document from the editor, tap the document's title at the top. The list shows your recent documents, and you can search for any other. Tap a document to open it in place of the current one.
 
-### Open two documents side by side
+### Keep two tools side by side
 
-On an iPad with enough room, you can show two documents next to each other. Each side has its own tools, pages, and undo history.
+On an iPad with enough room, you can pair a document with another document, a project, a Python notebook, the terminal, or your Mac.
 
 <Tabs>
   <Tab title="From the library">
-    Touch and hold a document, tap **Open Side by Side…**, then tap the second document in **Open Beside**.
+    Touch and hold a document, tap **Open Beside…**, then choose what to open next to it.
   </Tab>
   <Tab title="From the editor">
-    Tap **More** (the ellipsis button), tap **Open Side by Side…**, then tap the second document.
+    Tap **More** (the ellipsis button), tap **Open Beside**, then choose what to open next to the document.
   </Tab>
 </Tabs>
 
-- To resize the two sides, drag the divider between them. Touch and hold the divider for **Swap Sides** and **Equal Widths**.
+- To resize the two sides, drag the divider between them. Double-tap it to make them equal. To switch sides, choose **Swap Sides** in the menu at the top.
 - To work in one side, tap it.
-- To close one side, tap its close button at the top left. The other document stays open.
+- To close one side, tap its close button at the top left. The other side stays open.
 
-If the window gets too narrow for two documents, both stay open, and a switcher lets you move between them.
+If the window gets too narrow for both, they stay open, and a switcher lets you move between them. You can't record a lecture while your Mac is open in Lectra.
+
+### Save a workspace
+
+To return to the same pair later, choose **Save Workspace** in the menu at the top and give it a name. It appears on **Home** under **Workspaces**. You can also tap **New Workspace** (+) there. To remove one, open its **Workspace Options** and tap **Remove Workspace**. Only the pairing goes. Your documents and projects stay where they are.
+
+### Make a folder or workspace available offline
+
+Before you lose your connection, choose **Make Available Offline** on a folder or a saved workspace. Lectra shows what's ready and downloads any documents that aren't on your iPad yet. If a notebook needs Python, tap **Download Python** there. Your Mac always needs a network connection.
 
 ## Add documents to Favorites
 
@@ -88,13 +104,13 @@ To add a document to Favorites, tap the star on it. To remove it, tap the star a
 
 ## Organize documents into folders
 
-Folders appear in **Library** above your documents. A folder can hold documents and other folders.
+Folders appear in **Notes** above your documents. A folder can hold documents and other folders.
 
 ### Create a folder
 
 <Steps>
   <Step title="Open the More menu">
-    In **Library**, tap **More** (the ellipsis button), then tap **New Folder…**. To create a folder inside another folder, touch and hold that folder, then tap **New Folder Inside…**.
+    In **Notes**, tap **More** (the ellipsis button), then tap **New Folder…**. To create a folder inside another folder, touch and hold that folder, then tap **New Folder Inside…**.
   </Step>
   <Step title="Name the folder">
     In **New Folder**, type a name in **Folder Name** and choose a color.
@@ -145,7 +161,7 @@ Touch and hold a document, or tap its **More** button (the ellipsis on a card, o
 | Menu item | What it does |
 |---|---|
 | **Open** | Opens the document. |
-| **Open Side by Side…** | Opens the document next to another one. |
+| **Open Beside…** | Opens the document next to another document or tool. |
 | **Rename…** | Gives the document a new name. |
 | **Info** | Shows the document's kind, pages, where it came from, dates, and size. You can also rename it, change its folder, add it to Favorites, and add tags here. |
 | **Add to Favorites** | Adds the document to **Favorites**. |

@@ -1,81 +1,91 @@
 ---
-title: "Use the Scope Mesh demo in Claude or ChatGPT"
-description: "Connect the Scope Mesh demo to Claude, ChatGPT, or Claude Code, then let your assistant join the trip as a fifth traveler."
+title: "Use Mesh in Claude or ChatGPT"
+description: "Add Scope Mesh to your assistant so it can plan with a group or ask someone a private question for you."
 sidebarTitle: "Use in Claude or ChatGPT"
 ---
 
-You can connect the Scope Mesh demo to the assistant you already use. Your assistant can then run the demo trip, show you the questions the mesh would ask you, and join the trip for you as a fifth traveler. It answers only with yes or no and your first choice, so you can see how the plan changes.
-
-<Note>
-The connector runs the same simulation as the website. It needs no sign-in, it keeps nothing between messages, and it books nothing. It also lists tools for real meshes between people. Those aren't open yet, so they reply that meshes aren't available.
-</Note>
+Add Scope Mesh to an assistant once, and it can start plans, answer for you, and send private requests from a chat. The people you plan with can use their own assistant or [their browser](/mesh/overview#plan-with-a-group).
 
 ## Before you begin
 
-- You need a Claude or ChatGPT account that can add a custom connector. Free Claude accounts can add one custom connector. In ChatGPT, adding a custom connector needs developer mode, which isn't available on every plan.
-- The connector's address is `https://mesh.canvascope.org/mcp`.
+You need an assistant that accepts custom connectors. In ChatGPT, that depends on your plan. You don't need a Scope account, and Mesh doesn't ask you to sign in.
 
-## Connect the demo
+## Add Mesh
+
+Use this address:
+
+```text
+https://api.mesh.canvascope.org/mcp
+```
 
 <Tabs>
   <Tab title="Claude">
-    <Steps>
-      <Step title="Open Connectors">
-        On [claude.ai](https://claude.ai) or in the Claude desktop app, open **Customize**, then **Connectors**.
-      </Step>
-      <Step title="Add a custom connector">
-        Select **+**, then **Add custom connector**. Name it "Scope Mesh" and enter this address:
-
-        ```text
-        https://mesh.canvascope.org/mcp
-        ```
-
-        Then select **Add**.
-      </Step>
-      <Step title="Turn it on in a chat">
-        In a chat, select **+** at the lower left, then **Connectors**, and make sure **Scope Mesh** is turned on.
-      </Step>
-    </Steps>
+    1. Open **Settings** > **Connectors**.
+    2. Select **Add custom connector**.
+    3. Name it "Scope Mesh", paste the address, and add it.
+    4. In a chat, make sure Scope Mesh is turned on.
   </Tab>
   <Tab title="ChatGPT">
-    <Steps>
-      <Step title="Turn on developer mode">
-        In ChatGPT, open **Settings**, then **Security and login**, and turn on **Developer mode**.
-      </Step>
-      <Step title="Add Scope Mesh">
-        Go to **Plugins** and choose **+**. Name it "Scope Mesh" and enter this address:
-
-        ```text
-        https://mesh.canvascope.org/mcp
-        ```
-      </Step>
-    </Steps>
-    ChatGPT's menus change from time to time. If a step doesn't match what you see, check OpenAI's help center for how to add a custom app in developer mode.
+    On a plan that allows custom connectors, add a new connector in ChatGPT's settings. Name it "Scope Mesh" and paste the address. ChatGPT's menus change from time to time, so check OpenAI's help center if you can't find it.
   </Tab>
   <Tab title="Claude Code">
     In a terminal, run:
 
     ```bash
-    claude mcp add --transport http scope-mesh https://mesh.canvascope.org/mcp
+    claude mcp add --transport http scope-mesh https://api.mesh.canvascope.org/mcp
     ```
   </Tab>
 </Tabs>
 
-## Things to ask
+<Note>
+If you added `https://mesh.canvascope.org/mcp` before, replace it. That address only runs the demo with made-up people.
+</Note>
 
-- "Use Scope Mesh. Run the demo mesh and tell me what it decided."
-- "What would the mesh ask me if I joined the trip?"
-- "Join the trip for me. I'm free March 12–18 but not March 10–16, Tokyo is over my budget, I'd rather go to Seoul, and I prefer nonstop flights."
+For other assistants, see [Add Mesh to your assistant](https://mesh.canvascope.org/docs/quickstart/hosted).
 
-Your assistant asks you each question first, or uses what you've already told it. Change an answer and ask again to see the plan change. For example, if Tokyo is over your budget, the group goes to Seoul. If you can't make March 12–18, no plan works for everyone.
+## Try it with made-up people
 
-## What your assistant can do with the demo
+Paste this into a new chat:
 
-| What it can do | Details |
-| --- | --- |
-| Explain Scope Mesh | What a mesh is, and what is and isn't built yet. |
-| Run the demo trip | The event log, the proposal, and every answer the mesh received from each traveler. |
-| Show the questions for a fifth traveler | Whether you're free on each set of dates, whether each option is within your budget, your first choice, and whether you prefer nonstop flights. |
-| Join the trip for you | Sends only yes or no answers and your first choice, then shows the new plan. The connector refuses anything else, such as an exact budget or dates. |
+```text
+Use Scope Mesh to show me one private question between two made-up people, Sam and Maya. Play both sides. Connect them one to one. Sam asks "Where should we study?" with Library or Cafe, and Maya picks Library. Tell me what each of them saw, then disconnect them.
+```
 
-Your assistant can't approve a plan for you. In Scope Mesh, approval always comes from the person.
+## Connect with a real person
+
+To invite a friend, paste this:
+
+```text
+Use Scope Mesh to connect me with a friend. Ask for my first name, make a one-to-one invitation, and show me what my friend will see before you create it.
+```
+
+Send your friend the invitation. They can open it in a browser, or paste this into their own assistant:
+
+```text
+Use Scope Mesh. I have an invitation: PASTE_THE_LINK_OR_CODE. Show me what it is and what joining shares. Join only if I say yes.
+```
+
+After your friend joins, your assistant shows you their member ID. Compare it with your friend over a text or call, then confirm. After that, questions can go both ways.
+
+## Plan with a group
+
+Ask your assistant to find a time with friends. Say what it's for, how many people are coming, and which days could work. It gives you a link to share. If someone else started the plan in a browser, give your assistant the plan's code to join it.
+
+<Warning>
+Your assistant can misread you, or answer and approve without asking first. Tell it to check with you before it joins, answers, or agrees to a time.
+</Warning>
+
+## Remove Mesh
+
+Remove the connector in the same settings where you added it. This doesn't cancel plans you already joined. Leave those first. If a plan has already started, leaving closes it for everyone.
+
+## Related
+
+<CardGroup cols={2}>
+  <Card title="Mesh overview" icon="circle-nodes" href="/mesh/overview">
+    Plan, study, and ask questions in your browser.
+  </Card>
+  <Card title="Mesh and your privacy" icon="shield" href="/mesh/privacy">
+    What your assistant shares and what others see.
+  </Card>
+</CardGroup>

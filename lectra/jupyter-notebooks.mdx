@@ -18,12 +18,12 @@ Python needs a one-time download before a notebook can run. After that, notebook
 
 Use any of these:
 
-- In the sidebar, under **Work**, tap **Python**, and then tap **New Notebook**. With a hardware keyboard, press <kbd>⌘</kbd> <kbd>Shift</kbd> <kbd>N</kbd>.
+- In the sidebar, tap **Python**, and then tap **New Notebook**. On a narrow window, **Python Notebooks** is in **Code**. With a hardware keyboard, press <kbd>⌘</kbd> <kbd>Shift</kbd> <kbd>N</kbd>.
 - In your library, tap **New**, and then tap **Python Notebook**.
 
 The notebook opens with a new title. To rename it, tap the title at the top, or tap **More** > **Rename…**.
 
-Your Python notebooks are listed on the **Python** screen, newest first, and in your library with your other documents. To find one, use **Search Python notebooks** on the Python screen.
+Your Python notebooks are listed on the **Python** screen, newest first, and in your library with your other documents. To find one, use **Find a notebook** on the Python screen.
 
 ## Open an existing notebook
 
@@ -35,7 +35,7 @@ To open a `.ipynb` file, such as one from your course site, use any of these:
 - **From a project**: tap a `.ipynb` file in a project's file list. Lectra opens it full screen and saves your changes back to that file.
 - **From the terminal**: type `open` followed by the file name, such as `open lab1.ipynb`.
 
-If Lectra can't read the file, the notebook says **This notebook can't be opened** with the reason.
+If Lectra can't read the file, Lectra says **This notebook didn't open** with the reason.
 
 ## Write and run cells
 
@@ -60,7 +60,7 @@ If your code calls `input()`, a field appears under the running cell. Type your 
 
 ### Edit text cells
 
-Double-tap a text cell to edit it, or tap **More cell actions** > **Edit Text**. To see it formatted, press <kbd>Esc</kbd> or select another cell. Text cells show headings, lists, bold, italics, links, and code.
+Double-tap a text cell to edit it, or tap **More cell actions** > **Edit Text**. To see it formatted, press <kbd>Esc</kbd> or select another cell. Text cells show headings, lists, bold, italics, links, code, and equations written in LaTeX.
 
 ### Change, move, or delete a cell
 
@@ -104,6 +104,10 @@ Below each code cell, Lectra shows:
 
 When a cell has a lot of output, Lectra shortens it. Tap **Show All Output** to see all of it. To copy text output, press and hold it, and then tap **Copy Output**.
 
+### Keep a chart in your notes
+
+Under a plot, tap **Pin to Note**, and then choose a document. The chart is added to it as an image. After you run the notebook again, select the image in your note with the **Lasso** and tap **Refresh Chart** to update it.
+
 Notebooks that use common Jupyter commands, such as `%matplotlib inline`, `%time`, and `%pip install`, run without changes.
 
 ## Work with data files
@@ -142,7 +146,7 @@ To close a notebook, tap **Close**.
 
 ## Limits
 
-- Math written in LaTeX shows as plain text, not as formatted equations.
+- LaTeX that Lectra doesn't recognize shows as you wrote it.
 - Interactive widgets and outputs that need JavaScript show a text version instead. Lectra keeps the original output in the file.
 - Code cells don't offer tab completion.
 - Some steps, such as a long calculation inside a package, can't be interrupted. After a few seconds, Lectra offers **Restart Python** instead.
@@ -153,7 +157,7 @@ To close a notebook, tap **Close**.
   <Accordion title="Lectra asks “Download Python?”">
     Python isn't on your iPad yet. While you're online, tap the **Download** button in the dialog. To learn more, see [Run Python](/lectra/python#download-python).
   </Accordion>
-  <Accordion title="“This notebook can't be opened”">
+  <Accordion title="“This notebook didn't open”">
     The file isn't a valid `.ipynb` notebook. Download it again from its source, and then open it.
   </Accordion>
   <Accordion title="“Python is still busy”">

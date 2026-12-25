@@ -18,7 +18,7 @@ Lectra connects to GitHub with a personal access token that you create on GitHub
 
 <Steps>
   <Step title="Open Connect GitHub">
-    On the **Projects** screen, tap **Connect GitHub**. You can also connect from the **Clone Repository** sheet, or from the Git panel when a push or pull asks for credentials.
+    On the **Code** screen, tap **Connect GitHub**. You can also connect from the **Clone Repository** sheet, or from the Git panel when a push or pull asks for credentials.
   </Step>
   <Step title="Create a token on GitHub">
     Tap **Create a token on GitHub**. Give the token the `repo` scope. For a fine-grained token, give it read and write access to Contents.
@@ -28,15 +28,15 @@ Lectra connects to GitHub with a personal access token that you create on GitHub
   </Step>
 </Steps>
 
-When GitHub is connected, the **Projects** screen shows **GitHub Connected**. The token stays on this iPad and is sent only to GitHub. To remove it, tap **GitHub Connected**, and then tap **Disconnect GitHub**. Your projects and commits stay. To revoke the token completely, delete it in your GitHub account settings.
+When GitHub is connected, the **Code** screen shows **GitHub Connected**. The token stays on this iPad and is sent only to GitHub. To remove it, tap **GitHub Connected**, and then tap **Disconnect GitHub**. Your projects and commits stay. To revoke the token completely, delete it in your GitHub account settings.
 
 ## Clone a repository
 
 <Tabs>
-  <Tab title="From the Projects screen">
+  <Tab title="From the Code screen">
     <Steps>
       <Step title="Open Clone Repository">
-        On the **Projects** screen, tap **Add Project** (+) > **Clone Repository**. In your library, you can also tap **New** > **Clone Repository**.
+        On the **Code** screen, tap **Add Project** (+) > **Clone Repository**. In your library, you can also tap **New** > **Clone Repository**.
       </Step>
       <Step title="Choose the repository">
         Under **Clone from**, choose **Address** and type the repository's address, such as `https://github.com/owner/name` or `owner/name`. If GitHub is connected, you can choose **GitHub** instead and pick from your repositories. A lock marks private ones.
@@ -45,7 +45,7 @@ When GitHub is connected, the **Projects** screen shows **GitHub Connected**. Th
         By default, Lectra copies only the latest commit, which is faster for large repositories. To copy every commit, so that history and branches work offline, turn on **Download full history**.
       </Step>
       <Step title="Clone it">
-        Tap **Clone Repository**. Keep Lectra open until the clone finishes. The project then appears on the **Projects** screen.
+        Tap **Clone Repository**. Keep Lectra open until the clone finishes. The project then appears on the **Code** screen.
       </Step>
     </Steps>
   </Tab>
@@ -144,7 +144,7 @@ To learn more about the terminal, see [Use the terminal](/lectra/terminal).
 - Force-pushing and amending commits aren't available.
 - Git uses HTTPS addresses. If you type a GitHub SSH address, such as `git@github.com:owner/name.git`, Lectra uses its HTTPS address instead.
 - Your GitHub token is used only for github.com.
-- Git works on projects in Lectra. To work on a folder from the Files app, import it first. Lectra copies it into **Projects**.
+- Git works on projects in Lectra. To work on a folder from the Files app, import it first. Lectra copies it into your projects.
 
 If you need full Git, you can connect to another computer with `ssh` from the terminal. To learn how, see [Use the terminal](/lectra/terminal#connect-to-another-computer-with-ssh).
 

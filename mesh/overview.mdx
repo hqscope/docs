@@ -1,54 +1,73 @@
 ---
 title: "Scope Mesh overview"
-description: "Scope Mesh is an early preview of how personal AI agents could plan things together without sharing everyone's private information."
+description: "Find a time with a group, study with a partner, or ask one person a private question. You send a link, and nobody needs an account."
 sidebarTitle: "Overview"
 ---
 
-Scope Mesh is an early preview from Scope. It explores one question: when several people each have their own AI assistant, how can those assistants plan something together, like a trip or a dinner, without any one of them seeing everyone's calendar, inbox, or budget?
+Scope Mesh helps people agree on something without a long group chat. You share a link, each person answers privately, and nothing is set until people say yes to the same plan. It runs in your browser at [mesh.canvascope.org](https://mesh.canvascope.org), with no app and no account.
 
-In a mesh, each person's assistant keeps that person's information to itself. The mesh asks each assistant narrow questions, such as "Free March 12–18?" or "Is $1,280 within budget?", and gets back only the answer. It then proposes one plan that works for everyone. Nothing happens until every person approves that exact plan.
+| You want to | Open |
+| --- | --- |
+| Find a time for a group of 2 to 8 | [Group planner](https://mesh.canvascope.org/plan) |
+| Find a time to study with one person | [Study together](https://mesh.canvascope.org/study) |
+| Ask one person a private question | [Inbox](https://mesh.canvascope.org/inbox) |
+| Accept an invitation, or invite one person | [Connect](https://mesh.canvascope.org/connect) |
+| See how it works first | [Try the demo](/mesh/try-the-demo) |
 
 <Note>
-Scope Mesh is a preview. Today you can watch a simulated mesh on the website and try the same simulation from Claude or ChatGPT. Meshes between real people aren't open yet. To be first to try them, join the beta.
+Scope Mesh is an early preview. It doesn't check that people are who they say they are, and it never books or buys anything.
 </Note>
 
-## What you can do today
-
-<CardGroup cols={2}>
-  <Card title="Try the demo" icon="play" href="/mesh/try-the-demo">
-    Watch four friends' assistants plan a trip, and see exactly what the mesh learned about each person.
-  </Card>
-  <Card title="Use it in Claude or ChatGPT" icon="plug" href="/mesh/use-in-claude-or-chatgpt">
-    Connect the demo to your assistant, then join the trip as a fifth traveler.
-  </Card>
-  <Card title="Privacy in a mesh" icon="lock" href="/mesh/privacy">
-    How a mesh asks for answers instead of data, and why approvals belong to people.
-  </Card>
-  <Card title="Join the beta" icon="envelope" href="https://mesh.canvascope.org/#beta">
-    Tell us what your group would coordinate first, or which assistant you'd connect.
-  </Card>
-</CardGroup>
-
-## How a mesh works
+## Plan with a group
 
 <Steps>
-  <Step title="Start a mesh">
-    Someone describes what the group wants, such as "Plan a trip for our group."
+  <Step title="Start the plan">
+    Open the [group planner](https://mesh.canvascope.org/plan) and select **Start a plan**. Say what you're planning, choose up to seven days, and set the hours and length. You can also add a deadline, place, and budget.
   </Step>
-  <Step title="Invite assistants">
-    Each person joins with their own assistant.
+  <Step title="Send the link">
+    Select **Create plan and get a link**, then send the link to up to seven other people. They see the plan before they join.
   </Step>
-  <Step title="Answer privately">
-    Each assistant answers narrow questions from what it knows about its person. It sends the answer, never the calendar, inbox, or budget behind it.
+  <Step title="Everyone marks their free times">
+    Each person joins with a name and marks the half hours they're free. They can also join now and mark times later.
   </Step>
-  <Step title="Reach agreement">
-    The mesh finds a plan that works for everyone and proposes it.
+  <Step title="Find a time">
+    When everyone is in, the organizer selects **Start the plan**. Nobody else can join after that. Mesh proposes the earliest time everyone marked.
   </Step>
-  <Step title="Approve and act">
-    Every person approves the exact plan. If the plan changes, everyone approves again.
+  <Step title="Agree on it">
+    Each person selects **Yes, I'll be there** or **Try another time**. The time is set only when everyone says yes. Then you can select **Add to calendar** to download a calendar file.
   </Step>
 </Steps>
 
-## Join the beta
+The organizer can remove someone, stop new people from joining, set a deadline for answers, or go on without a person who hasn't answered. A plan expires seven days after it's created.
 
-On [mesh.canvascope.org](https://mesh.canvascope.org), select **Join the beta**, then choose **Email us to join** or **Open in Gmail**. You can also copy the address shown there and write to it from any email app. Say what your group would coordinate first, or which assistant you'd connect.
+Your browser remembers your place in a plan for up to 30 days. Anyone using that browser can answer as you, and clearing the site's data removes your access.
+
+## Study with one person
+
+Open [Study together](https://mesh.canvascope.org/study) and send your partner the one-use link, which works for 24 hours. Compare the member IDs you each see over a text or call, so you know you're connected to the right person. Then offer two or three times. When your partner picks one, you can both download a calendar file.
+
+## Ask one person a question
+
+After you [connect with someone](https://mesh.canvascope.org/connect), open your [Inbox](https://mesh.canvascope.org/inbox) to send one of these:
+
+- **Yes or no**
+- **Pick one**, with 2 to 5 options
+- **Free or busy**, for a time you name
+- **Handoff**, to ask them to take on a task
+
+A request expires after 24 hours unless you choose otherwise. Each browser can hold up to four connections. Under **What they can ask**, you choose what a person may send you, and **Disconnect** ends the connection.
+
+## Use an assistant instead
+
+Claude, ChatGPT, and other assistants that accept custom connectors can use Mesh for you. Someone using an assistant can join the same group plan as people using a browser. Plans that also settle a place, travel, or who does what need an assistant, and some of those go ahead when 80% say yes. A plan like that says so before you answer. See [Use Mesh in Claude or ChatGPT](/mesh/use-in-claude-or-chatgpt).
+
+## Related
+
+<CardGroup cols={2}>
+  <Card title="Mesh and your privacy" icon="shield" href="/mesh/privacy">
+    What other people see, what Scope can read, and how long it's kept.
+  </Card>
+  <Card title="Get help" icon="life-ring" href="/resources/get-help">
+    Report a problem or ask a question.
+  </Card>
+</CardGroup>

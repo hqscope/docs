@@ -1,39 +1,38 @@
 ---
-title: "Privacy in Scope Mesh"
-description: "How Scope Mesh asks for answers instead of your data, what it learns, and why every approval comes from a person."
+title: "Mesh and your privacy"
+description: "What other people see when you use Scope Mesh, what Scope can read, and how long it's kept."
 sidebarTitle: "Privacy"
 ---
 
-Scope Mesh is built around one idea: your assistant knows you, and the mesh doesn't need to. This page explains how that works, and what applies to the preview today.
+This page sums up what Mesh's own [security page](https://mesh.canvascope.org/docs/security) says. Read that page for the full details.
 
-## Answers, not data
+## What other people see
 
-When a mesh needs to know something about you, it asks your assistant a narrow question and gets back only the answer:
+People in your plan see your name, whether you've answered, and the time or plan that comes up. They don't see your answers. They can also see how many times each person has answered and, in plans of three or more, how many people approved. In a plan that goes ahead when 80% say yes, they see who's coming once it's set. A result can still give a hint. For example, if a time is proposed, everyone knows you marked it as free.
 
-| Instead of asking for | The mesh asks |
+Anyone with the plan's link or code can see the organizer's name, the plan, its times, how many people joined, and whether it has started, been set, or ended. Mesh doesn't check names, so make sure you know who you sent a link to.
+
+## What Scope can read
+
+Scope runs the service. While a plan is open, Scope can read the plan, the names, and the answers. Scope can also read private requests.
+
+Answers are encrypted where they're stored, but not end to end. The plan's title, place, times, names, and group chat aren't encrypted this way. By default, Scope also holds the key that signs your answers, so it could sign as you.
+
+Mesh never reads your calendar. Server logs can include IP addresses.
+
+## How long it's kept
+
+| What | How long |
 | --- | --- |
-| Your calendar | "Free March 12–18?" |
-| Your budget | "Is $1,280 within budget?" |
-| Your preference scores | "Which would you rather visit first?" |
+| Your answers in a plan | Until the plan ends |
+| The plan and its names | About 30 days after the plan expires, or after its time if one was set |
+| Private requests | Seven days after they expire, or until either person leaves |
+| Groups and one-to-one connections: names, IDs, join and leave times, and group chat | No set deletion date |
 
-Your calendar, email, budget, and accounts stay with your assistant. The mesh keeps the questions it asked and the answers it got, and nothing else.
+## Leaving
 
-<Note>
-Short answers can still say something about you. Enough yes-or-no questions about prices can narrow down a budget. That's why a mesh limits which questions it can ask, and why you can always see every answer it received.
-</Note>
+You can leave a plan at any time. Before it starts, you only give up your place, unless you're the organizer. If it has already started, leaving closes it for everyone. After a time is set, taking back your yes cancels the plan for everyone.
 
-## See what the mesh learned
+## If you use an assistant
 
-Every answer your assistant gives is recorded, so you can see exactly what the mesh learned about you. In the demo, turn on **Show what Scope Mesh learned** to see each traveler's questions and answers. See [Try the demo](/mesh/try-the-demo).
-
-## Approvals belong to people
-
-Your assistant can recommend a plan, but it can't commit you to one. Every person approves the exact proposal themselves. If anything about the plan changes, such as the time, the hotel, or the price, earlier approvals no longer count, and everyone approves again.
-
-## What the preview keeps
-
-- **The website demo** runs with made-up travelers. It doesn't ask for or collect anything about you.
-- **The demo connector** for Claude and ChatGPT needs no sign-in and keeps nothing between messages. When your assistant joins the trip for you, it sends only yes or no answers and your first choice, and the connector refuses anything else.
-- **Beta signups** go by email. Scope keeps your email to tell you when there's something to try.
-
-For how Scope handles your information across its apps, see [Privacy](/get-started/privacy) and the [Scope privacy policy](https://www.canvascope.org/privacy).
+Your assistant sends Mesh what you tell it to, and it can get an answer wrong or approve something without asking. What you type in the chat is also covered by that assistant's own privacy policy.

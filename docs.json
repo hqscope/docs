@@ -2,7 +2,7 @@
   "$schema": "https://mintlify.com/docs.json",
   "theme": "mint",
   "name": "Scope Docs",
-  "description": "Learn how to install and use every Scope app: the Chrome extension, Lectra for iPad, and Polya.",
+  "description": "Learn how to install and use every Scope app: Scope for Canvas, Lectra Notes, Polya, and Scope Mesh.",
   "colors": {
     "primary": "#C42B26",
     "light": "#E5484D",
@@ -303,11 +303,11 @@
         "header": "Get the apps",
         "items": [
           {
-            "label": "Scope for Chrome",
+            "label": "Scope for Canvas",
             "href": "https://chromewebstore.google.com/detail/scope/bamoelobnoepklagbcokjnlipfhcfdbb"
           },
           {
-            "label": "Lectra for iPad",
+            "label": "Lectra Notes",
             "href": "https://apps.apple.com/us/app/lectra-notes/id6759754531"
           },
           {

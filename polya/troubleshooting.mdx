@@ -1,10 +1,10 @@
 ---
 title: "Troubleshoot Polya"
-description: "Fix common problems with signing in, importing courses, chat and photos, the Study tab and exam coach, and the ChatGPT and Claude connectors."
+description: "Fix common problems with signing in, adding courses and files, chat, exam study, and the ChatGPT and Claude connectors."
 sidebarTitle: "Troubleshooting"
 ---
 
-Find your problem in the following sections. Each one lists what you see and what to do. If nothing here helps, [contact Polya support](#get-more-help).
+Find what you see in the following sections. If nothing here helps, [contact Polya support](#get-more-help).
 
 ## Signing in
 
@@ -26,136 +26,109 @@ Find your problem in the following sections. Each one lists what you see and wha
   </Accordion>
 </AccordionGroup>
 
-## Importing a course
+## Adding a course
 
 <AccordionGroup>
   <Accordion title="Canvas didn't accept that access token">
-    The token was mistyped, incomplete, or deleted in Canvas. Copy the whole token again, or create a new one in Canvas under **Account** > **Settings** > **Approved Integrations**. Also check that **Your school's Canvas web address** is the address you use to reach Canvas, starting with `https://`.
+    The token was mistyped, incomplete, or deleted in Canvas. Copy the whole token again, or create a new one under **Account** > **Settings** > **Approved Integrations**. Also check that the Canvas address is the one you use to reach Canvas in a browser.
   </Accordion>
-  <Accordion title="Your Canvas access token stopped working — paste a new one.">
-    The token expired or was deleted in Canvas. Create a new token in Canvas, then select **Add a course** > **Paste a Canvas access token** and enter it. See [Add a course with a Canvas access token](/polya/add-a-course#add-a-course-with-a-canvas-access-token).
+  <Accordion title="Your Canvas connection expired">
+    The token expired or was deleted in Canvas. Create a new one, then select **Add a course** > **Paste a Canvas access token**.
   </Accordion>
   <Accordion title="We couldn't find any active courses on this Canvas account">
-    Canvas didn't list any current courses for you. Your term may not have started, or the course may not be published yet. Check back once the course appears in Canvas. If you have more than one Canvas account, select **Use a different Canvas**.
+    Your term may not have started, or the course may not be published yet. Check back once it appears in Canvas. If you have more than one Canvas account, select **Use a different Canvas**.
   </Accordion>
   <Accordion title="Nothing arrives when I use the Scope extension">
-    - Make sure the extension is signed in with the same Google account you use on askpolya.com.
-    - Make sure you're on the course's page in Canvas when you choose **Study in Polya**.
-    - Keep the **Add a course** page open in Polya. It updates by itself.
+    - Sign in to the extension with the same Google account you use on askpolya.com.
+    - Be on the course's page in Canvas when you choose **Study in Polya**.
+    - Keep the page open in Polya. It updates by itself. You can also select **Check now**.
 
-    If nothing arrives after a few minutes, select **paste a Canvas access token** on the Polya page and use a token instead. For help with the extension, see [Scope extension overview](/chrome/overview).
+    If it still doesn't arrive, use a [Canvas access token](/polya/add-a-course#add-a-course-with-a-canvas-access-token).
   </Accordion>
-  <Accordion title="An import seems stuck or says it's waiting its turn">
-    Imports run in the background and can pause when Polya is under heavy use. The sidebar then says **Things are busier than usual, so this import is waiting its turn.** It continues on its own, and you can close Polya.
-
-    Polya also limits how many pages it reads for one account each day. If you brought in several large courses at once, part of the import can wait until the next day.
+  <Accordion title="An import seems stuck">
+    Imports can pause when Polya is busy, and Polya limits how many pages it reads for one account each day. The import continues on its own. You can close Polya.
   </Accordion>
   <Accordion title="Some materials from Canvas are missing">
-    - Polya brings in only PDF files from Canvas. Save Word or PowerPoint files as PDFs and [upload them](/polya/materials#upload-your-own-files).
-    - A PDF over 30 MB shows **Couldn't read**. Upload only the chapters or pages you need.
+    - Polya doesn't read Word or PowerPoint files from Canvas. Download them from Canvas, then [upload them](/polya/materials#upload-your-own-files).
     - If your instructor hides a part of the course, such as Files, Polya may not be able to see it.
-    - If the course changed since you added it, select **Check for updates** on the **Materials** tab. See [Check for updates](/polya/materials#check-for-updates).
-  </Accordion>
-  <Accordion title="That course has too many items to bring in at once.">
-    The course is too large to send in one go from the extension. Use a [Canvas access token](/polya/add-a-course#add-a-course-with-a-canvas-access-token) instead.
+    - If the course changed since you added it, select **Check for updates** on the **Materials** tab.
   </Accordion>
   <Accordion title="We couldn't open that website.">
-    The course website didn't respond or isn't public. Check that the address opens in your browser without signing in. See [Add a course website](/polya/add-a-course#add-a-course-website).
+    Check that the address opens in your browser without signing in. Polya can only read public sites.
   </Accordion>
 </AccordionGroup>
 
-## A file shows Couldn't read
+## Files
 
-Polya couldn't read the item. Try the following:
-
-- **For an item from Canvas or a course website**, select **Check for updates** on the **Materials** tab. Polya tries items that couldn't be read again.
-- **For a file you uploaded**, check that it opens on your computer, then upload it again. If it's a PDF that was printed from another app, export it again as a PDF first.
-- **For a PDF over 30 MB**, upload only the chapters or pages you need.
-- **For a Google file on a course website**, it may be shared only with your school's Google accounts. Polya can't open those. Download it as a PDF and upload it.
-
-## A file shows Scanned — skipped
-
-Polya found no readable text in the file, even after reading the images of its pages. This can happen with very faint scans or handwriting. If you have a clearer copy, upload it.
+<AccordionGroup>
+  <Accordion title="A file shows Couldn't read">
+    - For a file you uploaded, check that it opens on your computer, then select **Replace**.
+    - For an item from Canvas or a website, select **Try again** or **Check for updates**.
+    - For a PDF over 30 MB, upload only the chapters or pages you need.
+  </Accordion>
+  <Accordion title="A file shows Scanned, not read">
+    Polya found no readable text, which can happen with faint scans or handwriting. Add a clearer copy.
+  </Accordion>
+  <Accordion title="My Word or PowerPoint file won't upload">
+    Polya reads `.docx` and `.pptx` files. Save an older format as one of those, or as a PDF. Remove any password first. If a file is all pictures or equations, save it as a PDF.
+  </Accordion>
+</AccordionGroup>
 
 ## Storage is full
 
-If Polya shows **Couldn't import** with **Your Lectra storage is full**, your Scope account has used all of its storage. Polya and Lectra share the same storage, so files in either app count toward it. Nothing you've already imported is affected.
+If Polya shows **Couldn't import** with **Your Lectra storage is full**, your Scope account has used all of its storage. Polya and Lectra share it. Nothing you've already imported is affected.
 
-To make room, remove courses you no longer need from Polya, or free up space in Lectra. Then try again. To learn more, see [Lectra backups](/lectra/backups).
+To make room, remove courses you no longer need from Polya, or free up space in Lectra. Then try again. See [Lectra backups](/lectra/backups).
 
 ## Chat
 
 <AccordionGroup>
   <Accordion title="Polya can't answer right now">
-    Polya is under heavy use. Your question stays in the box. Select **Try Again** in a little while.
+    Polya is busy. Your question stays in the box. Select **Try again** in a little while.
   </Accordion>
-  <Accordion title="You've reached today's study-chat limit. It resets tomorrow.">
-    Each account can send 100 chat messages a day. You can still use the **Study** tab, and your materials and conversations are safe.
+  <Accordion title="You've reached today's study-chat limit">
+    Each account can send 40 chat messages an hour and 100 a day. You can still use the **Study** tab.
   </Accordion>
   <Accordion title="An answer has no citations">
-    Polya couldn't find the topic in your materials, so it answered from general knowledge. Check that the course's materials are **Ready** on the **Materials** tab. If the material is missing, [upload it](/polya/materials#upload-your-own-files) or [check for updates](/polya/materials#check-for-updates).
+    Polya didn't find the topic in your materials, so it answered from general knowledge. Check that the files you expect are **Ready** on the **Materials** tab, and add any that are missing.
   </Accordion>
   <Accordion title="An answer looks wrong">
-    Polya can make mistakes. Open the citation to see what the source says. If the answer doesn't match your course, trust the source and your instructor. You can tell Polya what looks off and ask it to check again.
+    Select **Something off?** under the answer to check its source or ask for another explanation. If it doesn't match your course, trust the source and your instructor.
   </Accordion>
   <Accordion title="Polya won't give me the full answer">
-    The course's study mode limits how much Polya gives away. In **Guided** mode, show your attempt first or select **I'm stuck — next step**. To get full answers, switch the course to **Open** or **Review**. See [Study modes](/polya/study-modes).
+    The course's study mode holds it back. In **Guided** mode, show your attempt first or select **I'm stuck**. To get full answers, switch to **Open** or **Review**. See [Study modes](/polya/study-modes).
   </Accordion>
-  <Accordion title="Practice mode showed an answer key">
-    Polya recognizes answer keys by their file names. Files named with words like "solutions", "answers", or "soln" are hidden in Practice mode. An answer key with a different name isn't recognized. If you uploaded it, upload it again with "solutions" in the name.
+  <Accordion title="Polya showed an answer key in Guided or Practice mode">
+    Polya recognizes answer keys mostly by name. If you uploaded it, upload it again with "solutions" in the name.
   </Accordion>
   <Accordion title="My photo won't add to a message">
-    You can add up to 4 photos to one message and 60 photos a day, across chat and the exam coach. Only photos can be added; to add a PDF, [upload it](/polya/materials#upload-your-own-files) on the **Materials** tab. If your storage is full, see [Storage is full](#storage-is-full).
-  </Accordion>
-  <Accordion title="Polya says it can't see part of my file">
-    Polya couldn't read a figure, image, or diagram in that file. Describe what it shows, or [add a photo](/polya/chat#add-photos-to-a-message) of it to your question.
+    You can add 4 photos to one message and 60 a day. To use a PDF, [upload it](/polya/materials#upload-your-own-files) on the **Materials** tab. If your storage is full, see [Storage is full](#storage-is-full).
   </Accordion>
   <Accordion title="A cited PDF doesn't show on my phone">
-    Phone browsers often can't show a PDF inside the page. Select **Open the PDF ↗** to open it in its own tab.
+    Phone browsers often can't show a PDF inside a page. Select **Open the PDF ↗** to open it in its own tab.
   </Accordion>
 </AccordionGroup>
 
-## Study tab
+## Exam study
 
 <AccordionGroup>
-  <Accordion title="Suggest topics doesn't appear">
-    **Suggest topics** is in the exam's details, and only shows while the exam has no topics. If you've already added topics, edit the map yourself with **Edit**, or add topics with **Add**. See [Edit the topic map](/polya/study#edit-the-topic-map).
-  </Accordion>
-  <Accordion title="I can't find Exam details or my plan on my phone">
-    On narrow screens, select **Plan & progress** at the top of the exam page to see your plan, progress, and mistakes. To open the exam's details, select **+ Add materials** below the message box.
-  </Accordion>
-  <Accordion title="There's no Mock exam button on my phone">
-    On a phone, ask the coach for a mock exam in a message, like "I'd like a timed mock exam." See [Take a mock exam](/polya/study#take-a-mock-exam).
-  </Accordion>
   <Accordion title="A mock exam is still being written">
-    Polya writes each question and checks every answer twice, so a mock exam can take a few minutes. You can leave the page and come back. If Polya says **Writing questions is taking longer than usual. Try again in a moment; nothing is lost.**, select **Try again**.
+    Polya checks every answer twice, so this can take a few minutes. You can leave and come back. If it says writing is taking longer than usual, select **Try again**.
   </Accordion>
-  <Accordion title="I left a mock exam and the clock kept running">
-    The clock keeps running if you leave, like a real exam. Open the exam and select **Resume mock**. When time runs out, Polya hands the mock exam in for you.
-  </Accordion>
-  <Accordion title="A topic went back to Needs review">
-    An exam-ready topic moves to **Needs review** when you don't get your latest question on it fully right, or when you haven't practiced it for three days. Practice it again to bring it back. See [Topic stages](/polya/study#topic-stages).
-  </Accordion>
-  <Accordion title="A written answer's score looks wrong">
-    Written answers are scored by AI against a list of points a full answer needs, and the score can be wrong. Open **A full-marks answer** to compare, and tell the coach what you think it missed.
-  </Accordion>
-  <Accordion title="You've reached today's coaching limit. It resets tomorrow.">
-    The exam coach has a daily limit. You can still practice with **Drill weak spots**, and your plan and progress are saved.
+  <Accordion title="I left a mock exam">
+    The clock keeps running. Open the exam and select **Resume** on the same device, because your answers are saved there. When time runs out, Polya hands it in.
   </Accordion>
   <Accordion title="Polya couldn't find clear topics for this exam">
-    Select **Edit details** and paste what the exam covers in **What it covers**, or mark the formula sheet under **Formula sheet & past exams**. Then select **Suggest topics** again.
+    Open **Exam details, topics and files**, select **Edit details**, and fill in **What it covers**. You can also mark a formula sheet. Then select **Suggest topics** again.
   </Accordion>
   <Accordion title="Polya couldn't write a question it was sure of">
-    No new question passed Polya's checks for that topic. Select **Try again**, or practice another topic. Topics with more course material behind them work best.
+    No new question passed Polya's checks. Try again, or practice another topic. Topics with more course material work best.
   </Accordion>
-  <Accordion title="That's today's limit for new questions">
-    You've asked for new questions about eight times today. Questions you missed still come back for review. You can write new ones tomorrow.
+  <Accordion title="I've reached a daily limit">
+    See [Limits](/polya/study#limits). Your plan and progress are saved.
   </Accordion>
   <Accordion title="My numeric answer won't submit">
-    Polya shows why under the box, for example **Check the parentheses.** or `Use * between numbers and names, like 2*pi.` Fix the expression and try again. For what you can type, see [Writing expressions](/polya/study#writing-expressions).
-  </Accordion>
-  <Accordion title="A practice question is wrong or off-topic">
-    Below the worked solution, select **Report a problem with this question**, add a note if you like, and select **Send report**. The question won't come up again.
+    Polya says why under the box. For what you can type, see [Write expressions](/polya/study#write-expressions).
   </Accordion>
 </AccordionGroup>
 
@@ -182,27 +155,6 @@ To make room, remove courses you no longer need from Polya, or free up space in 
   </Accordion>
 </AccordionGroup>
 
-## Limits at a glance
-
-| Limit | Value |
-| --- | --- |
-| Chat messages | 40 per hour and 100 per day, per account |
-| Length of one chat question | 8,000 characters |
-| Photos in one message | 4 |
-| Photos per day, across chat and the exam coach | 60 |
-| Uploaded PDF | 30 MB and 300 pages per file |
-| Uploaded photo | 5 MB, after Polya shrinks it |
-| Upload file types | `.pdf`, photos, `.txt`, `.json`, `.vtt`, `.srt` |
-| File types brought in from Canvas | PDF only, up to 30 MB per file |
-| Pages read from a course website | About 120 |
-| PDF pages read per account per day | 10,000, then the rest waits until the next day |
-| Exam coach replies | 60 per hour and about 100 per day, per account |
-| New practice question requests | About 8 per day |
-| Written answers checked | About 60 per day |
-| Mock exams set up | 3 per day |
-| **Suggest topics** | About 6 per day |
-| Connector search question | 2,000 characters |
-
 ## Get more help
 
-Email [hello@askpolya.com](mailto:hello@askpolya.com) from the address you sign in with. Say which course and page you were on and what message you saw. For other ways to reach Scope, see [Get help](/resources/get-help).
+Select **Send feedback** in the sidebar, or email [hello@askpolya.com](mailto:hello@askpolya.com) from the address you sign in with. Say which course and page you were on and what message you saw. For the other Scope apps, see [Get help](/resources/get-help).

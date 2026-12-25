@@ -4,7 +4,7 @@
 
 <p align="center">
   <b>The help site for every Scope app.</b><br>
-  Task-by-task guides for the Scope extension for Chrome, Lectra for iPad, and Polya, published at <a href="https://docs.canvascope.org">docs.canvascope.org</a>.
+  Task-by-task guides for Scope for Canvas, Lectra Notes, Polya, and Scope Mesh, published at <a href="https://docs.canvascope.org">docs.canvascope.org</a>.
 </p>
 
 <p align="center">
@@ -48,7 +48,7 @@ The site has six tabs and 77 pages. A page appears in the sidebar only when [`do
 | **Chrome extension** | 21 | Installing, connecting courses, search, due dates, Ask Scope, study tools, Send to Lectra, shortcuts |
 | **Lectra** | 27 | Library, Apple Pencil markup, notebooks, scanning, recording lectures, Python and Jupyter, Git, Lectra for Mac, backups |
 | **Polya** | 11 | Adding a course, chat with citations, study modes, exam practice, using Polya in ChatGPT and Claude |
-| **Scope Mesh** | 4 | The early preview: what a mesh is, the website demo, using the demo in Claude and ChatGPT, privacy |
+| **Scope Mesh** | 4 | The early preview: planning with a group by link, the demo, using Mesh in Claude and ChatGPT, privacy |
 | **Help** | 6 | Getting help, troubleshooting, FAQ, glossary, release notes, legal |
 
 Pages are built from Mintlify's components, so each kind of content has one consistent shape.
@@ -103,7 +103,7 @@ npx mint validate       # build errors and warnings
 npx mint broken-links   # internal links that point nowhere
 ```
 
-On November 4, 2026, both checks passed.
+On December 25, 2026, both checks passed.
 
 ## Layout
 
@@ -112,8 +112,8 @@ On November 4, 2026, both checks passed.
 | `docs.json` | Site settings, theme, colors, and the sidebar navigation |
 | `index.mdx` | Home page |
 | `get-started/` | What Scope is, quickstart, accounts, privacy |
-| `chrome/` | The Scope extension for Chrome |
-| `lectra/` | Lectra for iPad, plus Lectra for Mac and Lectra Receiver |
+| `chrome/` | Scope for Canvas, the Chrome extension |
+| `lectra/` | Lectra Notes for iPad and iPhone, plus Lectra for Mac and Lectra Receiver |
 | `polya/` | Polya, the course tutor at askpolya.com |
 | `mesh/` | Scope Mesh, the early preview at mesh.canvascope.org |
 | `resources/` | Help, troubleshooting, FAQ, glossary, release notes, legal |
